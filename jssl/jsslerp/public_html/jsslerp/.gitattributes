@@ -1,0 +1,3 @@
+*.php text eol=crlf
+*.ini text eol=crlf
+.htaccess text eol=crlf

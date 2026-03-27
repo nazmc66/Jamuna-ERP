@@ -1,0 +1,647 @@
+ERROR 1068 (42000) at line 5: Multiple primary key defined
+ERROR 1068 (42000) at line 13: Multiple primary key defined
+ERROR 1068 (42000) at line 19: Multiple primary key defined
+ERROR 1068 (42000) at line 25: Multiple primary key defined
+ERROR 1068 (42000) at line 34: Multiple primary key defined
+ERROR 1068 (42000) at line 40: Multiple primary key defined
+ERROR 1068 (42000) at line 49: Multiple primary key defined
+ERROR 1068 (42000) at line 56: Multiple primary key defined
+ERROR 1068 (42000) at line 63: Multiple primary key defined
+ERROR 1068 (42000) at line 70: Multiple primary key defined
+ERROR 1068 (42000) at line 76: Multiple primary key defined
+ERROR 1068 (42000) at line 84: Multiple primary key defined
+ERROR 1068 (42000) at line 94: Multiple primary key defined
+ERROR 1068 (42000) at line 101: Multiple primary key defined
+ERROR 1068 (42000) at line 110: Multiple primary key defined
+ERROR 1068 (42000) at line 119: Multiple primary key defined
+ERROR 1068 (42000) at line 125: Multiple primary key defined
+ERROR 1068 (42000) at line 134: Multiple primary key defined
+ERROR 1068 (42000) at line 140: Multiple primary key defined
+ERROR 1068 (42000) at line 146: Multiple primary key defined
+ERROR 1068 (42000) at line 152: Multiple primary key defined
+ERROR 1068 (42000) at line 159: Multiple primary key defined
+ERROR 1068 (42000) at line 165: Multiple primary key defined
+ERROR 1068 (42000) at line 171: Multiple primary key defined
+ERROR 1068 (42000) at line 177: Multiple primary key defined
+ERROR 1068 (42000) at line 183: Multiple primary key defined
+ERROR 1068 (42000) at line 189: Multiple primary key defined
+ERROR 1068 (42000) at line 195: Multiple primary key defined
+ERROR 1068 (42000) at line 201: Multiple primary key defined
+ERROR 1068 (42000) at line 207: Multiple primary key defined
+ERROR 1068 (42000) at line 213: Multiple primary key defined
+ERROR 1068 (42000) at line 219: Multiple primary key defined
+ERROR 1068 (42000) at line 225: Multiple primary key defined
+ERROR 1068 (42000) at line 231: Multiple primary key defined
+ERROR 1068 (42000) at line 241: Multiple primary key defined
+ERROR 1068 (42000) at line 247: Multiple primary key defined
+ERROR 1068 (42000) at line 253: Multiple primary key defined
+ERROR 1068 (42000) at line 259: Multiple primary key defined
+ERROR 1068 (42000) at line 266: Multiple primary key defined
+ERROR 1068 (42000) at line 273: Multiple primary key defined
+ERROR 1068 (42000) at line 279: Multiple primary key defined
+ERROR 1068 (42000) at line 285: Multiple primary key defined
+ERROR 1068 (42000) at line 292: Multiple primary key defined
+ERROR 1068 (42000) at line 298: Multiple primary key defined
+ERROR 1068 (42000) at line 304: Multiple primary key defined
+ERROR 1068 (42000) at line 310: Multiple primary key defined
+ERROR 1068 (42000) at line 316: Multiple primary key defined
+ERROR 1068 (42000) at line 325: Multiple primary key defined
+ERROR 1068 (42000) at line 331: Multiple primary key defined
+ERROR 1068 (42000) at line 337: Multiple primary key defined
+ERROR 1068 (42000) at line 343: Multiple primary key defined
+ERROR 1068 (42000) at line 349: Multiple primary key defined
+ERROR 1068 (42000) at line 356: Multiple primary key defined
+ERROR 1068 (42000) at line 362: Multiple primary key defined
+ERROR 1068 (42000) at line 368: Multiple primary key defined
+ERROR 1068 (42000) at line 374: Multiple primary key defined
+ERROR 1068 (42000) at line 380: Multiple primary key defined
+ERROR 1068 (42000) at line 386: Multiple primary key defined
+ERROR 1068 (42000) at line 392: Multiple primary key defined
+ERROR 1709 (HY000) at line 398: Index column size too large. The maximum column size is 767 bytes.
+ERROR 1068 (42000) at line 406: Multiple primary key defined
+ERROR 1068 (42000) at line 414: Multiple primary key defined
+ERROR 1068 (42000) at line 422: Multiple primary key defined
+ERROR 1068 (42000) at line 430: Multiple primary key defined
+ERROR 1068 (42000) at line 437: Multiple primary key defined
+ERROR 1068 (42000) at line 445: Multiple primary key defined
+ERROR 1068 (42000) at line 451: Multiple primary key defined
+ERROR 1068 (42000) at line 458: Multiple primary key defined
+ERROR 1068 (42000) at line 464: Multiple primary key defined
+ERROR 1068 (42000) at line 470: Multiple primary key defined
+ERROR 1068 (42000) at line 476: Multiple primary key defined
+ERROR 1068 (42000) at line 482: Multiple primary key defined
+ERROR 1068 (42000) at line 488: Multiple primary key defined
+ERROR 1068 (42000) at line 494: Multiple primary key defined
+ERROR 1068 (42000) at line 500: Multiple primary key defined
+ERROR 1068 (42000) at line 506: Multiple primary key defined
+ERROR 1068 (42000) at line 512: Multiple primary key defined
+ERROR 1068 (42000) at line 518: Multiple primary key defined
+ERROR 1068 (42000) at line 524: Multiple primary key defined
+ERROR 1068 (42000) at line 530: Multiple primary key defined
+ERROR 1068 (42000) at line 536: Multiple primary key defined
+ERROR 1068 (42000) at line 542: Multiple primary key defined
+ERROR 1068 (42000) at line 548: Multiple primary key defined
+ERROR 1068 (42000) at line 554: Multiple primary key defined
+ERROR 1068 (42000) at line 560: Multiple primary key defined
+ERROR 1068 (42000) at line 566: Multiple primary key defined
+ERROR 1068 (42000) at line 572: Multiple primary key defined
+ERROR 1068 (42000) at line 578: Multiple primary key defined
+ERROR 1068 (42000) at line 584: Multiple primary key defined
+ERROR 1068 (42000) at line 590: Multiple primary key defined
+ERROR 1068 (42000) at line 596: Multiple primary key defined
+ERROR 1068 (42000) at line 602: Multiple primary key defined
+ERROR 1068 (42000) at line 608: Multiple primary key defined
+ERROR 1068 (42000) at line 614: Multiple primary key defined
+ERROR 1068 (42000) at line 620: Multiple primary key defined
+ERROR 1068 (42000) at line 626: Multiple primary key defined
+ERROR 1068 (42000) at line 632: Multiple primary key defined
+ERROR 1068 (42000) at line 638: Multiple primary key defined
+ERROR 1068 (42000) at line 644: Multiple primary key defined
+ERROR 1068 (42000) at line 650: Multiple primary key defined
+ERROR 1068 (42000) at line 656: Multiple primary key defined
+ERROR 1068 (42000) at line 662: Multiple primary key defined
+ERROR 1068 (42000) at line 668: Multiple primary key defined
+ERROR 1068 (42000) at line 674: Multiple primary key defined
+ERROR 1068 (42000) at line 680: Multiple primary key defined
+ERROR 1068 (42000) at line 686: Multiple primary key defined
+ERROR 1068 (42000) at line 692: Multiple primary key defined
+ERROR 1068 (42000) at line 698: Multiple primary key defined
+ERROR 1068 (42000) at line 704: Multiple primary key defined
+ERROR 1068 (42000) at line 710: Multiple primary key defined
+ERROR 1068 (42000) at line 716: Multiple primary key defined
+ERROR 1068 (42000) at line 722: Multiple primary key defined
+ERROR 1068 (42000) at line 728: Multiple primary key defined
+ERROR 1068 (42000) at line 734: Multiple primary key defined
+ERROR 1068 (42000) at line 740: Multiple primary key defined
+ERROR 1068 (42000) at line 747: Multiple primary key defined
+ERROR 1068 (42000) at line 754: Multiple primary key defined
+ERROR 1068 (42000) at line 760: Multiple primary key defined
+ERROR 1068 (42000) at line 766: Multiple primary key defined
+ERROR 1068 (42000) at line 772: Multiple primary key defined
+ERROR 1068 (42000) at line 778: Multiple primary key defined
+ERROR 1068 (42000) at line 784: Multiple primary key defined
+ERROR 1068 (42000) at line 791: Multiple primary key defined
+ERROR 1068 (42000) at line 797: Multiple primary key defined
+ERROR 1068 (42000) at line 803: Multiple primary key defined
+ERROR 1068 (42000) at line 809: Multiple primary key defined
+ERROR 1068 (42000) at line 815: Multiple primary key defined
+ERROR 1068 (42000) at line 821: Multiple primary key defined
+ERROR 1068 (42000) at line 827: Multiple primary key defined
+ERROR 1061 (42000) at line 833: Duplicate key name 'id'
+ERROR 1068 (42000) at line 839: Multiple primary key defined
+ERROR 1068 (42000) at line 846: Multiple primary key defined
+ERROR 1068 (42000) at line 852: Multiple primary key defined
+ERROR 1068 (42000) at line 859: Multiple primary key defined
+ERROR 1068 (42000) at line 865: Multiple primary key defined
+ERROR 1068 (42000) at line 871: Multiple primary key defined
+ERROR 1068 (42000) at line 877: Multiple primary key defined
+ERROR 1068 (42000) at line 883: Multiple primary key defined
+ERROR 1068 (42000) at line 889: Multiple primary key defined
+ERROR 1068 (42000) at line 895: Multiple primary key defined
+ERROR 1068 (42000) at line 901: Multiple primary key defined
+ERROR 1068 (42000) at line 907: Multiple primary key defined
+ERROR 1068 (42000) at line 913: Multiple primary key defined
+ERROR 1061 (42000) at line 919: Duplicate key name 'id'
+ERROR 1068 (42000) at line 926: Multiple primary key defined
+ERROR 1068 (42000) at line 932: Multiple primary key defined
+ERROR 1068 (42000) at line 938: Multiple primary key defined
+ERROR 1068 (42000) at line 944: Multiple primary key defined
+ERROR 1068 (42000) at line 950: Multiple primary key defined
+ERROR 1068 (42000) at line 959: Multiple primary key defined
+ERROR 1068 (42000) at line 965: Multiple primary key defined
+ERROR 1068 (42000) at line 971: Multiple primary key defined
+ERROR 1068 (42000) at line 977: Multiple primary key defined
+ERROR 1068 (42000) at line 983: Multiple primary key defined
+ERROR 1068 (42000) at line 989: Multiple primary key defined
+ERROR 1068 (42000) at line 996: Multiple primary key defined
+ERROR 1068 (42000) at line 1002: Multiple primary key defined
+ERROR 1068 (42000) at line 1009: Multiple primary key defined
+ERROR 1068 (42000) at line 1015: Multiple primary key defined
+ERROR 1068 (42000) at line 1021: Multiple primary key defined
+ERROR 1068 (42000) at line 1027: Multiple primary key defined
+ERROR 1068 (42000) at line 1033: Multiple primary key defined
+ERROR 1068 (42000) at line 1039: Multiple primary key defined
+ERROR 1068 (42000) at line 1045: Multiple primary key defined
+ERROR 1068 (42000) at line 1051: Multiple primary key defined
+ERROR 1068 (42000) at line 1057: Multiple primary key defined
+ERROR 1068 (42000) at line 1063: Multiple primary key defined
+ERROR 1068 (42000) at line 1069: Multiple primary key defined
+ERROR 1068 (42000) at line 1076: Multiple primary key defined
+ERROR 1068 (42000) at line 1082: Multiple primary key defined
+ERROR 1068 (42000) at line 1088: Multiple primary key defined
+ERROR 1068 (42000) at line 1095: Multiple primary key defined
+ERROR 1068 (42000) at line 1101: Multiple primary key defined
+ERROR 1068 (42000) at line 1107: Multiple primary key defined
+ERROR 1068 (42000) at line 1113: Multiple primary key defined
+ERROR 1068 (42000) at line 1119: Multiple primary key defined
+ERROR 1068 (42000) at line 1125: Multiple primary key defined
+ERROR 1068 (42000) at line 1131: Multiple primary key defined
+ERROR 1068 (42000) at line 1137: Multiple primary key defined
+ERROR 1068 (42000) at line 1143: Multiple primary key defined
+ERROR 1068 (42000) at line 1149: Multiple primary key defined
+ERROR 1068 (42000) at line 1155: Multiple primary key defined
+ERROR 1068 (42000) at line 1161: Multiple primary key defined
+ERROR 1068 (42000) at line 1167: Multiple primary key defined
+ERROR 1068 (42000) at line 1173: Multiple primary key defined
+ERROR 1068 (42000) at line 1179: Multiple primary key defined
+ERROR 1068 (42000) at line 1185: Multiple primary key defined
+ERROR 1068 (42000) at line 1191: Multiple primary key defined
+ERROR 1068 (42000) at line 1197: Multiple primary key defined
+ERROR 1068 (42000) at line 1203: Multiple primary key defined
+ERROR 1068 (42000) at line 1209: Multiple primary key defined
+ERROR 1068 (42000) at line 1215: Multiple primary key defined
+ERROR 1068 (42000) at line 1221: Multiple primary key defined
+ERROR 1068 (42000) at line 1230: Multiple primary key defined
+ERROR 1068 (42000) at line 1239: Multiple primary key defined
+ERROR 1068 (42000) at line 1248: Multiple primary key defined
+ERROR 1068 (42000) at line 1255: Multiple primary key defined
+ERROR 1068 (42000) at line 1261: Multiple primary key defined
+ERROR 1068 (42000) at line 1267: Multiple primary key defined
+ERROR 1068 (42000) at line 1274: Multiple primary key defined
+ERROR 1068 (42000) at line 1282: Multiple primary key defined
+ERROR 1068 (42000) at line 1288: Multiple primary key defined
+ERROR 1068 (42000) at line 1296: Multiple primary key defined
+ERROR 1068 (42000) at line 1303: Multiple primary key defined
+ERROR 1068 (42000) at line 1309: Multiple primary key defined
+ERROR 1068 (42000) at line 1316: Multiple primary key defined
+ERROR 1068 (42000) at line 1322: Multiple primary key defined
+ERROR 1068 (42000) at line 1328: Multiple primary key defined
+ERROR 1068 (42000) at line 1334: Multiple primary key defined
+ERROR 1068 (42000) at line 1340: Multiple primary key defined
+ERROR 1068 (42000) at line 1346: Multiple primary key defined
+ERROR 1068 (42000) at line 1352: Multiple primary key defined
+ERROR 1068 (42000) at line 1358: Multiple primary key defined
+ERROR 1068 (42000) at line 1364: Multiple primary key defined
+ERROR 1068 (42000) at line 1370: Multiple primary key defined
+ERROR 1068 (42000) at line 1376: Multiple primary key defined
+ERROR 1068 (42000) at line 1382: Multiple primary key defined
+ERROR 1068 (42000) at line 1394: Multiple primary key defined
+ERROR 1068 (42000) at line 1405: Multiple primary key defined
+ERROR 1068 (42000) at line 1411: Multiple primary key defined
+ERROR 1068 (42000) at line 1420: Multiple primary key defined
+ERROR 1068 (42000) at line 1430: Multiple primary key defined
+ERROR 1061 (42000) at line 1436: Duplicate key name 'id'
+ERROR 1068 (42000) at line 1442: Multiple primary key defined
+ERROR 1068 (42000) at line 1448: Multiple primary key defined
+ERROR 1068 (42000) at line 1454: Multiple primary key defined
+ERROR 1068 (42000) at line 1460: Multiple primary key defined
+ERROR 1068 (42000) at line 1469: Multiple primary key defined
+ERROR 1068 (42000) at line 1475: Multiple primary key defined
+ERROR 1068 (42000) at line 1481: Multiple primary key defined
+ERROR 1068 (42000) at line 1487: Multiple primary key defined
+ERROR 1068 (42000) at line 1493: Multiple primary key defined
+ERROR 1068 (42000) at line 1499: Multiple primary key defined
+ERROR 1068 (42000) at line 1505: Multiple primary key defined
+ERROR 1068 (42000) at line 1511: Multiple primary key defined
+ERROR 1068 (42000) at line 1517: Multiple primary key defined
+ERROR 1068 (42000) at line 1523: Multiple primary key defined
+ERROR 1068 (42000) at line 1529: Multiple primary key defined
+ERROR 1068 (42000) at line 1535: Multiple primary key defined
+ERROR 1068 (42000) at line 1541: Multiple primary key defined
+ERROR 1068 (42000) at line 1547: Multiple primary key defined
+ERROR 1068 (42000) at line 1553: Multiple primary key defined
+ERROR 1068 (42000) at line 1559: Multiple primary key defined
+ERROR 1068 (42000) at line 1565: Multiple primary key defined
+ERROR 1068 (42000) at line 1571: Multiple primary key defined
+ERROR 1068 (42000) at line 1577: Multiple primary key defined
+ERROR 1068 (42000) at line 1584: Multiple primary key defined
+ERROR 1068 (42000) at line 1591: Multiple primary key defined
+ERROR 1068 (42000) at line 1597: Multiple primary key defined
+ERROR 1068 (42000) at line 1603: Multiple primary key defined
+ERROR 1068 (42000) at line 1609: Multiple primary key defined
+ERROR 1068 (42000) at line 1615: Multiple primary key defined
+ERROR 1068 (42000) at line 1621: Multiple primary key defined
+ERROR 1068 (42000) at line 1627: Multiple primary key defined
+ERROR 1068 (42000) at line 1633: Multiple primary key defined
+ERROR 1068 (42000) at line 1639: Multiple primary key defined
+ERROR 1068 (42000) at line 1647: Multiple primary key defined
+ERROR 1068 (42000) at line 1653: Multiple primary key defined
+ERROR 1068 (42000) at line 1659: Multiple primary key defined
+ERROR 1068 (42000) at line 1668: Multiple primary key defined
+ERROR 1068 (42000) at line 1677: Multiple primary key defined
+ERROR 1068 (42000) at line 1683: Multiple primary key defined
+ERROR 1068 (42000) at line 1690: Multiple primary key defined
+ERROR 1068 (42000) at line 1697: Multiple primary key defined
+ERROR 1068 (42000) at line 1704: Multiple primary key defined
+ERROR 1068 (42000) at line 1710: Multiple primary key defined
+ERROR 1068 (42000) at line 1716: Multiple primary key defined
+ERROR 1068 (42000) at line 1722: Multiple primary key defined
+ERROR 1068 (42000) at line 1728: Multiple primary key defined
+ERROR 1068 (42000) at line 1734: Multiple primary key defined
+ERROR 1068 (42000) at line 1740: Multiple primary key defined
+ERROR 1068 (42000) at line 1746: Multiple primary key defined
+ERROR 1068 (42000) at line 1752: Multiple primary key defined
+ERROR 1068 (42000) at line 1758: Multiple primary key defined
+ERROR 1068 (42000) at line 1764: Multiple primary key defined
+ERROR 1068 (42000) at line 1770: Multiple primary key defined
+ERROR 1068 (42000) at line 1776: Multiple primary key defined
+ERROR 1068 (42000) at line 1782: Multiple primary key defined
+ERROR 1068 (42000) at line 1791: Multiple primary key defined
+ERROR 1068 (42000) at line 1797: Multiple primary key defined
+ERROR 1068 (42000) at line 1803: Multiple primary key defined
+ERROR 1068 (42000) at line 1809: Multiple primary key defined
+ERROR 1068 (42000) at line 1815: Multiple primary key defined
+ERROR 1068 (42000) at line 1821: Multiple primary key defined
+ERROR 1068 (42000) at line 1827: Multiple primary key defined
+ERROR 1068 (42000) at line 1838: Multiple primary key defined
+ERROR 1068 (42000) at line 1844: Multiple primary key defined
+ERROR 1068 (42000) at line 1852: Multiple primary key defined
+ERROR 1068 (42000) at line 1862: Multiple primary key defined
+ERROR 1068 (42000) at line 1868: Multiple primary key defined
+ERROR 1068 (42000) at line 1874: Multiple primary key defined
+ERROR 1068 (42000) at line 1880: Multiple primary key defined
+ERROR 1068 (42000) at line 1886: Multiple primary key defined
+ERROR 1068 (42000) at line 1892: Multiple primary key defined
+ERROR 1068 (42000) at line 1898: Multiple primary key defined
+ERROR 1068 (42000) at line 1904: Multiple primary key defined
+ERROR 1068 (42000) at line 1910: Multiple primary key defined
+ERROR 1068 (42000) at line 1916: Multiple primary key defined
+ERROR 1068 (42000) at line 1922: Multiple primary key defined
+ERROR 1068 (42000) at line 1928: Multiple primary key defined
+ERROR 1068 (42000) at line 1934: Multiple primary key defined
+ERROR 1068 (42000) at line 1940: Multiple primary key defined
+ERROR 1068 (42000) at line 1946: Multiple primary key defined
+ERROR 1068 (42000) at line 1952: Multiple primary key defined
+ERROR 1068 (42000) at line 1958: Multiple primary key defined
+ERROR 1068 (42000) at line 1964: Multiple primary key defined
+ERROR 1068 (42000) at line 1970: Multiple primary key defined
+ERROR 1068 (42000) at line 1976: Multiple primary key defined
+ERROR 1068 (42000) at line 1982: Multiple primary key defined
+ERROR 1068 (42000) at line 1990: Multiple primary key defined
+ERROR 1068 (42000) at line 1996: Multiple primary key defined
+ERROR 1068 (42000) at line 2002: Multiple primary key defined
+ERROR 1068 (42000) at line 2008: Multiple primary key defined
+ERROR 1068 (42000) at line 2014: Multiple primary key defined
+ERROR 1068 (42000) at line 2020: Multiple primary key defined
+ERROR 1068 (42000) at line 2026: Multiple primary key defined
+ERROR 1068 (42000) at line 2033: Multiple primary key defined
+ERROR 1068 (42000) at line 2040: Multiple primary key defined
+ERROR 1068 (42000) at line 2046: Multiple primary key defined
+ERROR 1068 (42000) at line 2052: Multiple primary key defined
+ERROR 1068 (42000) at line 2058: Multiple primary key defined
+ERROR 1068 (42000) at line 2064: Multiple primary key defined
+ERROR 1068 (42000) at line 2070: Multiple primary key defined
+ERROR 1068 (42000) at line 2076: Multiple primary key defined
+ERROR 1068 (42000) at line 2082: Multiple primary key defined
+ERROR 1068 (42000) at line 2088: Multiple primary key defined
+ERROR 1068 (42000) at line 2094: Multiple primary key defined
+ERROR 1068 (42000) at line 2100: Multiple primary key defined
+ERROR 1068 (42000) at line 2106: Multiple primary key defined
+ERROR 1068 (42000) at line 2112: Multiple primary key defined
+ERROR 1068 (42000) at line 2118: Multiple primary key defined
+ERROR 1068 (42000) at line 2124: Multiple primary key defined
+ERROR 1068 (42000) at line 2130: Multiple primary key defined
+ERROR 1068 (42000) at line 2136: Multiple primary key defined
+ERROR 1068 (42000) at line 2142: Multiple primary key defined
+ERROR 1068 (42000) at line 2148: Multiple primary key defined
+ERROR 1068 (42000) at line 2154: Multiple primary key defined
+ERROR 1068 (42000) at line 2160: Multiple primary key defined
+ERROR 1068 (42000) at line 2166: Multiple primary key defined
+ERROR 1068 (42000) at line 2172: Multiple primary key defined
+ERROR 1068 (42000) at line 2178: Multiple primary key defined
+ERROR 1068 (42000) at line 2184: Multiple primary key defined
+ERROR 1068 (42000) at line 2192: Multiple primary key defined
+ERROR 1068 (42000) at line 2198: Multiple primary key defined
+ERROR 1068 (42000) at line 2204: Multiple primary key defined
+ERROR 1068 (42000) at line 2210: Multiple primary key defined
+ERROR 1068 (42000) at line 2216: Multiple primary key defined
+ERROR 1068 (42000) at line 2223: Multiple primary key defined
+ERROR 1068 (42000) at line 2229: Multiple primary key defined
+ERROR 1068 (42000) at line 2235: Multiple primary key defined
+ERROR 1068 (42000) at line 2241: Multiple primary key defined
+ERROR 1068 (42000) at line 2247: Multiple primary key defined
+ERROR 1068 (42000) at line 2253: Multiple primary key defined
+ERROR 1068 (42000) at line 2259: Multiple primary key defined
+ERROR 1068 (42000) at line 2265: Multiple primary key defined
+ERROR 1068 (42000) at line 2272: Multiple primary key defined
+ERROR 1068 (42000) at line 2278: Multiple primary key defined
+ERROR 1068 (42000) at line 2284: Multiple primary key defined
+ERROR 1068 (42000) at line 2290: Multiple primary key defined
+ERROR 1068 (42000) at line 2296: Multiple primary key defined
+ERROR 1068 (42000) at line 2302: Multiple primary key defined
+ERROR 1068 (42000) at line 2308: Multiple primary key defined
+ERROR 1068 (42000) at line 2314: Multiple primary key defined
+ERROR 1068 (42000) at line 2320: Multiple primary key defined
+ERROR 1068 (42000) at line 2326: Multiple primary key defined
+ERROR 1068 (42000) at line 2332: Multiple primary key defined
+ERROR 1068 (42000) at line 2338: Multiple primary key defined
+ERROR 1068 (42000) at line 2344: Multiple primary key defined
+ERROR 1068 (42000) at line 2350: Multiple primary key defined
+ERROR 1068 (42000) at line 2356: Multiple primary key defined
+ERROR 1068 (42000) at line 2362: Multiple primary key defined
+ERROR 1068 (42000) at line 2368: Multiple primary key defined
+ERROR 1068 (42000) at line 2374: Multiple primary key defined
+ERROR 1068 (42000) at line 2380: Multiple primary key defined
+ERROR 1068 (42000) at line 2386: Multiple primary key defined
+ERROR 1068 (42000) at line 2392: Multiple primary key defined
+ERROR 1068 (42000) at line 2398: Multiple primary key defined
+ERROR 1068 (42000) at line 2404: Multiple primary key defined
+ERROR 1068 (42000) at line 2410: Multiple primary key defined
+ERROR 1068 (42000) at line 2416: Multiple primary key defined
+ERROR 1068 (42000) at line 2422: Multiple primary key defined
+ERROR 1068 (42000) at line 2428: Multiple primary key defined
+ERROR 1068 (42000) at line 2434: Multiple primary key defined
+ERROR 1068 (42000) at line 2440: Multiple primary key defined
+ERROR 1068 (42000) at line 2446: Multiple primary key defined
+ERROR 1068 (42000) at line 2452: Multiple primary key defined
+ERROR 1068 (42000) at line 2458: Multiple primary key defined
+ERROR 1068 (42000) at line 2465: Multiple primary key defined
+ERROR 1068 (42000) at line 2472: Multiple primary key defined
+ERROR 1068 (42000) at line 2479: Multiple primary key defined
+ERROR 1068 (42000) at line 2486: Multiple primary key defined
+ERROR 1068 (42000) at line 2493: Multiple primary key defined
+ERROR 1068 (42000) at line 2500: Multiple primary key defined
+ERROR 1068 (42000) at line 2507: Multiple primary key defined
+ERROR 1068 (42000) at line 2514: Multiple primary key defined
+ERROR 1068 (42000) at line 2521: Multiple primary key defined
+ERROR 1068 (42000) at line 2528: Multiple primary key defined
+ERROR 1068 (42000) at line 2537: Multiple primary key defined
+ERROR 1068 (42000) at line 2546: Multiple primary key defined
+ERROR 1068 (42000) at line 2554: Multiple primary key defined
+ERROR 1068 (42000) at line 2560: Multiple primary key defined
+ERROR 1068 (42000) at line 2566: Multiple primary key defined
+ERROR 1068 (42000) at line 2573: Multiple primary key defined
+ERROR 1068 (42000) at line 2579: Multiple primary key defined
+ERROR 1068 (42000) at line 2585: Multiple primary key defined
+ERROR 1068 (42000) at line 2594: Multiple primary key defined
+ERROR 1068 (42000) at line 2600: Multiple primary key defined
+ERROR 1068 (42000) at line 2608: Multiple primary key defined
+ERROR 1068 (42000) at line 2614: Multiple primary key defined
+ERROR 1068 (42000) at line 2620: Multiple primary key defined
+ERROR 1068 (42000) at line 2628: Multiple primary key defined
+ERROR 1068 (42000) at line 2634: Multiple primary key defined
+ERROR 1068 (42000) at line 2641: Multiple primary key defined
+ERROR 1068 (42000) at line 2647: Multiple primary key defined
+ERROR 1068 (42000) at line 2653: Multiple primary key defined
+ERROR 1068 (42000) at line 2661: Multiple primary key defined
+ERROR 1068 (42000) at line 2669: Multiple primary key defined
+ERROR 1068 (42000) at line 2675: Multiple primary key defined
+ERROR 1068 (42000) at line 2683: Multiple primary key defined
+ERROR 1068 (42000) at line 2690: Multiple primary key defined
+ERROR 1068 (42000) at line 2696: Multiple primary key defined
+ERROR 1068 (42000) at line 2702: Multiple primary key defined
+ERROR 1068 (42000) at line 2708: Multiple primary key defined
+ERROR 1068 (42000) at line 2714: Multiple primary key defined
+ERROR 1068 (42000) at line 2720: Multiple primary key defined
+ERROR 1068 (42000) at line 2726: Multiple primary key defined
+ERROR 1068 (42000) at line 2732: Multiple primary key defined
+ERROR 1068 (42000) at line 2741: Multiple primary key defined
+ERROR 1068 (42000) at line 2747: Multiple primary key defined
+ERROR 1068 (42000) at line 2753: Multiple primary key defined
+ERROR 1068 (42000) at line 2759: Multiple primary key defined
+ERROR 1068 (42000) at line 2765: Multiple primary key defined
+ERROR 1068 (42000) at line 2771: Multiple primary key defined
+ERROR 1068 (42000) at line 2777: Multiple primary key defined
+ERROR 1068 (42000) at line 2783: Multiple primary key defined
+ERROR 1068 (42000) at line 2789: Multiple primary key defined
+ERROR 1068 (42000) at line 2795: Multiple primary key defined
+ERROR 1068 (42000) at line 2801: Multiple primary key defined
+ERROR 1068 (42000) at line 2807: Multiple primary key defined
+ERROR 1068 (42000) at line 2813: Multiple primary key defined
+ERROR 1068 (42000) at line 2819: Multiple primary key defined
+ERROR 1068 (42000) at line 2825: Multiple primary key defined
+ERROR 1068 (42000) at line 2831: Multiple primary key defined
+ERROR 1068 (42000) at line 2837: Multiple primary key defined
+ERROR 1068 (42000) at line 2843: Multiple primary key defined
+ERROR 1068 (42000) at line 2849: Multiple primary key defined
+ERROR 1068 (42000) at line 2855: Multiple primary key defined
+ERROR 1068 (42000) at line 2861: Multiple primary key defined
+ERROR 1068 (42000) at line 2867: Multiple primary key defined
+ERROR 1068 (42000) at line 2873: Multiple primary key defined
+ERROR 1068 (42000) at line 2879: Multiple primary key defined
+ERROR 1068 (42000) at line 2886: Multiple primary key defined
+ERROR 1068 (42000) at line 2895: Multiple primary key defined
+ERROR 1068 (42000) at line 2904: Multiple primary key defined
+ERROR 1068 (42000) at line 2910: Multiple primary key defined
+ERROR 1068 (42000) at line 2916: Multiple primary key defined
+ERROR 1068 (42000) at line 2923: Multiple primary key defined
+ERROR 1068 (42000) at line 2929: Multiple primary key defined
+ERROR 1068 (42000) at line 2937: Multiple primary key defined
+ERROR 1068 (42000) at line 2944: Multiple primary key defined
+ERROR 1068 (42000) at line 2950: Multiple primary key defined
+ERROR 1068 (42000) at line 2958: Multiple primary key defined
+ERROR 1068 (42000) at line 2964: Multiple primary key defined
+ERROR 1068 (42000) at line 2970: Multiple primary key defined
+ERROR 1068 (42000) at line 2976: Multiple primary key defined
+ERROR 1068 (42000) at line 2982: Multiple primary key defined
+ERROR 1068 (42000) at line 2988: Multiple primary key defined
+ERROR 1068 (42000) at line 2994: Multiple primary key defined
+ERROR 1068 (42000) at line 3000: Multiple primary key defined
+ERROR 1068 (42000) at line 3006: Multiple primary key defined
+ERROR 1068 (42000) at line 3012: Multiple primary key defined
+ERROR 1068 (42000) at line 3018: Multiple primary key defined
+ERROR 1068 (42000) at line 3024: Multiple primary key defined
+ERROR 1068 (42000) at line 3030: Multiple primary key defined
+ERROR 1068 (42000) at line 3036: Multiple primary key defined
+ERROR 1068 (42000) at line 3042: Multiple primary key defined
+ERROR 1068 (42000) at line 3048: Multiple primary key defined
+ERROR 1068 (42000) at line 3054: Multiple primary key defined
+ERROR 1068 (42000) at line 3060: Multiple primary key defined
+ERROR 1068 (42000) at line 3069: Multiple primary key defined
+ERROR 1068 (42000) at line 3075: Multiple primary key defined
+ERROR 1068 (42000) at line 3081: Multiple primary key defined
+ERROR 1068 (42000) at line 3087: Multiple primary key defined
+ERROR 1068 (42000) at line 3093: Multiple primary key defined
+ERROR 1068 (42000) at line 3099: Multiple primary key defined
+ERROR 1068 (42000) at line 3105: Multiple primary key defined
+ERROR 1068 (42000) at line 3111: Multiple primary key defined
+ERROR 1068 (42000) at line 3117: Multiple primary key defined
+ERROR 1068 (42000) at line 3123: Multiple primary key defined
+ERROR 1068 (42000) at line 3129: Multiple primary key defined
+ERROR 1068 (42000) at line 3135: Multiple primary key defined
+ERROR 1068 (42000) at line 3141: Multiple primary key defined
+ERROR 1068 (42000) at line 3147: Multiple primary key defined
+ERROR 1068 (42000) at line 3153: Multiple primary key defined
+ERROR 1068 (42000) at line 3159: Multiple primary key defined
+ERROR 1068 (42000) at line 3165: Multiple primary key defined
+ERROR 1068 (42000) at line 3171: Multiple primary key defined
+ERROR 1068 (42000) at line 3178: Multiple primary key defined
+ERROR 1068 (42000) at line 3185: Multiple primary key defined
+ERROR 1068 (42000) at line 3191: Multiple primary key defined
+ERROR 1068 (42000) at line 3197: Multiple primary key defined
+ERROR 1068 (42000) at line 3203: Multiple primary key defined
+ERROR 1068 (42000) at line 3209: Multiple primary key defined
+ERROR 1068 (42000) at line 3215: Multiple primary key defined
+ERROR 1068 (42000) at line 3221: Multiple primary key defined
+ERROR 1068 (42000) at line 3227: Multiple primary key defined
+ERROR 1068 (42000) at line 3233: Multiple primary key defined
+ERROR 1068 (42000) at line 3239: Multiple primary key defined
+ERROR 1068 (42000) at line 3245: Multiple primary key defined
+ERROR 1068 (42000) at line 3251: Multiple primary key defined
+ERROR 1068 (42000) at line 3257: Multiple primary key defined
+ERROR 1068 (42000) at line 3264: Multiple primary key defined
+ERROR 1068 (42000) at line 3270: Multiple primary key defined
+ERROR 1068 (42000) at line 3276: Multiple primary key defined
+ERROR 1068 (42000) at line 3283: Multiple primary key defined
+ERROR 1068 (42000) at line 3290: Multiple primary key defined
+ERROR 1068 (42000) at line 3297: Multiple primary key defined
+ERROR 1068 (42000) at line 3303: Multiple primary key defined
+ERROR 1068 (42000) at line 3309: Multiple primary key defined
+ERROR 1068 (42000) at line 3316: Multiple primary key defined
+ERROR 1075 (42000) at line 3706: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3712: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3718: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3724: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3730: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3736: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3742: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3748: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3754: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3760: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3766: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3772: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3778: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3784: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3790: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3796: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3802: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3808: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3814: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3820: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3826: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3832: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3838: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3844: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3850: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3856: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3862: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3868: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3874: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3880: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3886: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3892: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3898: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3904: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3910: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3916: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3922: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3928: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3934: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3940: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3946: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3952: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3958: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3964: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3970: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3976: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3982: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3988: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 3994: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4000: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4006: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4012: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4018: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4024: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4030: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4036: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4042: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4048: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4054: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4060: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4066: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4072: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4078: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4084: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4090: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4096: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4102: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4108: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4114: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4120: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4126: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4132: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4138: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4144: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4150: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4156: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4162: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4168: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4174: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4180: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4186: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4192: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4198: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4204: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4210: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4216: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4222: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4228: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4234: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4240: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4246: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4252: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4258: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4264: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4270: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4276: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4282: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4288: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4294: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4300: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4306: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4312: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4318: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4324: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4330: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4336: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4342: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4348: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4354: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4360: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4366: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4372: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4378: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4384: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4390: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4396: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4402: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4408: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4414: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4420: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4426: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4432: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4438: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4444: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1075 (42000) at line 4450: Incorrect table definition; there can be only one auto column and it must be defined as a key
+ERROR 1231 (42000) at line 7418: Variable 'character_set_client' can't be set to the value of 'NULL'
+ERROR 1231 (42000) at line 7420: Variable 'collation_connection' can't be set to the value of 'NULL'

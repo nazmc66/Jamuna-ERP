@@ -1,0 +1,4894 @@
+Folder PATH listing for volume M.2 SSD 128GB
+Volume serial number is 0040-7AA0
+I:.
++---5089
+|   \---api
++---acc_mod
+|   +---common
+|   |   \---js
+|   +---pages
+|   |   +---aging_report
+|   |   +---coa
+|   |   +---dash_images
+|   |   +---files
+|   |   +---financial_report
+|   |   +---fixed_asset
+|   |   +---images
+|   |   +---ledger
+|   |   +---ledger_1
+|   |   +---ledger_backup
+|   |   +---po_payment
+|   |   +---so_receipt
+|   |   +---so_receipt_golden
+|   |   \---trial_balance
+|   \---template
++---all_module_apk
++---apps
+|   +---assets
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       |       +---forms
+|   |       |       +---helpers
+|   |       |       +---mixins
+|   |       |       +---utilities
+|   |       |       \---vendor
+|   |       +---chart-js-3.3.1
+|   |       |   \---chunks
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       +---sparklines
+|   |       \---swiperjs-6.6.2
+|   +---config
+|   +---files
+|   |   \---att
+|   \---inc
++---assets
+|   +---css
+|   +---fancy
+|   +---GBox
+|   +---images
+|   |   \---login
+|   +---js
+|   +---support
+|   \---template
++---asset_mod
+|   +---common
+|   +---css
+|   +---pages
+|   |   +---asset
+|   |   +---asset_issue
+|   |   +---asset_rec
+|   |   +---asset_register
+|   |   +---dep
+|   |   +---fixed_asset
+|   |   +---inventory
+|   |   +---item_info
+|   |   +---main
+|   |   +---po
+|   |   +---register
+|   |   \---report
+|   \---template
++---bill_mod
+|   +---pages
+|   |   +---admin
+|   |   +---bill
+|   |   +---delivery
+|   |   +---main
+|   |   +---mr
+|   |   +---po
+|   |   +---po_backup
+|   |   +---po_foreign
+|   |   +---po_old
+|   |   +---report
+|   |   +---return
+|   |   +---return22
+|   |   +---rma_report
+|   |   +---setup
+|   |   |   \---summer
+|   |   |       +---font
+|   |   |       +---lang
+|   |   |       \---plugin
+|   |   |           +---databasic
+|   |   |           +---hello
+|   |   |           \---specialchars
+|   |   +---task
+|   |   +---task_report
+|   |   +---vendor_report
+|   |   \---workorder
+|   +---support
+|   \---template
++---controller
+|   +---configure
+|   \---tools
++---crm_mod
+|   +---common
+|   +---pages
+|   |   +---assign_contact_person
+|   |   +---assign_lead_person
+|   |   +---campaign_management
+|   |   +---communication
+|   |   +---dealer
+|   |   +---employee_list
+|   |   +---home
+|   |   +---include
+|   |   |   \---Style
+|   |   +---info_maker
+|   |   +---lead
+|   |   |   \---imgs
+|   |   |       \---company_logo
+|   |   +---lead_management
+|   |   +---main
+|   |   +---org
+|   |   |   \---imgs
+|   |   |       \---company_logo
+|   |   +---report
+|   |   +---roll
+|   |   +---service
+|   |   +---setup
+|   |   \---task_management
+|   |       \---imgs
+|   |           \---task_attachment
+|   \---template
++---crm_mod_21-09-2023
+|   +---common
+|   +---pages
+|   |   +---assign_contact_person
+|   |   +---assign_lead_person
+|   |   +---campaign_management
+|   |   +---communication
+|   |   +---dealer
+|   |   +---employee_list
+|   |   +---home
+|   |   +---include
+|   |   |   \---Style
+|   |   +---info_maker
+|   |   +---lead
+|   |   |   \---imgs
+|   |   |       \---company_logo
+|   |   +---lead_management
+|   |   +---main
+|   |   +---org
+|   |   |   \---imgs
+|   |   |       \---company_logo
+|   |   +---property
+|   |   +---report
+|   |   +---roll
+|   |   +---service
+|   |   +---setup
+|   |   \---task_management
+|   |       \---imgs
+|   |           \---task_attachment
+|   \---template
++---crm_mod_old
+|   +---common
+|   +---pages
+|   |   +---assign_contact_person
+|   |   +---assign_lead_person
+|   |   +---communication
+|   |   +---dealer
+|   |   +---home
+|   |   +---lead
+|   |   +---main
+|   |   +---report
+|   |   +---roll
+|   |   +---service
+|   |   \---setup
+|   \---template
++---customer_mod
+|   +---common
+|   +---css
+|   |   \---images
+|   +---pages
+|   |   +---cdo
+|   |   +---dealer
+|   |   +---main
+|   |   |   +---assets
+|   |   |   |   +---css
+|   |   |   |   |   +---apps
+|   |   |   |   |   +---authentication
+|   |   |   |   |   +---components
+|   |   |   |   |   |   +---cards
+|   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   \---timeline
+|   |   |   |   |   +---dashboard
+|   |   |   |   |   +---elements
+|   |   |   |   |   +---forms
+|   |   |   |   |   +---pages
+|   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   +---error
+|   |   |   |   |   |   +---faq
+|   |   |   |   |   |   \---privacy
+|   |   |   |   |   +---tables
+|   |   |   |   |   +---users
+|   |   |   |   |   \---widgets
+|   |   |   |   +---img
+|   |   |   |   \---js
+|   |   |   |       +---apps
+|   |   |   |       +---authentication
+|   |   |   |       +---clipboard
+|   |   |   |       +---components
+|   |   |   |       |   +---notification
+|   |   |   |       |   \---session-timeout
+|   |   |   |       +---dashboard
+|   |   |   |       +---elements
+|   |   |   |       +---forms
+|   |   |   |       |   \---bootstrap_validation
+|   |   |   |       +---ie11fix
+|   |   |   |       +---libs
+|   |   |   |       +---pages
+|   |   |   |       |   +---coming-soon
+|   |   |   |       |   \---faq
+|   |   |   |       +---users
+|   |   |   |       \---widgets
+|   |   |   +---bootstrap
+|   |   |   |   +---css
+|   |   |   |   \---js
+|   |   |   \---plugins
+|   |   |       +---animate
+|   |   |       +---apex
+|   |   |       +---autocomplete
+|   |   |       +---blockui
+|   |   |       +---bootstrap-maxlength
+|   |   |       +---bootstrap-range-Slider
+|   |   |       +---bootstrap-select
+|   |   |       +---bootstrap-touchspin
+|   |   |       +---countdown
+|   |   |       +---counter
+|   |   |       +---drag-and-drop
+|   |   |       |   \---dragula
+|   |   |       +---dropify
+|   |   |       |   \---fonts
+|   |   |       +---editors
+|   |   |       |   +---markdown
+|   |   |       |   \---quill
+|   |   |       +---file-upload
+|   |   |       +---flatpickr
+|   |   |       +---font-icons
+|   |   |       |   \---fontawesome
+|   |   |       |       +---css
+|   |   |       |       \---webfonts
+|   |   |       +---fullcalendar
+|   |   |       +---highlight
+|   |   |       |   \---styles
+|   |   |       +---input-mask
+|   |   |       +---jquery-step
+|   |   |       +---jquery-ui
+|   |   |       |   \---images
+|   |   |       +---jvector
+|   |   |       |   +---africa
+|   |   |       |   +---asia
+|   |   |       |   +---continents
+|   |   |       |   +---europe
+|   |   |       |   +---north_america
+|   |   |       |   +---oceania
+|   |   |       |   +---south-america
+|   |   |       |   \---worldmap_script
+|   |   |       +---lightbox
+|   |   |       |   \---default-skin
+|   |   |       +---loaders
+|   |   |       +---notification
+|   |   |       |   \---snackbar
+|   |   |       +---noUiSlider
+|   |   |       +---perfect-scrollbar
+|   |   |       +---pricing-table
+|   |   |       |   \---css
+|   |   |       +---select2
+|   |   |       +---sweetalerts
+|   |   |       +---table
+|   |   |       |   \---datatable
+|   |   |       |       \---button-ext
+|   |   |       +---tagInput
+|   |   |       \---treeview
+|   |   +---report
+|   |   \---wo
+|   +---support
+|   \---template
++---damage_mod
+|   +---css
+|   +---greybox
+|   +---images
+|   +---js
+|   +---pages
+|   |   +---admin
+|   |   +---buyer
+|   |   +---chalan_report
+|   |   +---damage_report
+|   |   +---dm
+|   |   +---do
+|   |   +---edit_wo
+|   |   +---factory
+|   |   +---main
+|   |   +---mr
+|   |   |   +---production_issue
+|   |   |   \---production_receive
+|   |   +---ob
+|   |   +---odo
+|   |   +---other_issue
+|   |   +---other_receive
+|   |   +---other_sales
+|   |   +---pr
+|   |   +---production_issue
+|   |   +---production_receive
+|   |   +---product_manage
+|   |   +---raw_material_manage
+|   |   +---report
+|   |   +---SCS
+|   |   +---setup
+|   |   +---template
+|   |   +---workorder
+|   |   \---ws
+|   +---pic
+|   +---support
+|   \---template
++---dashboard_assets
+|   +---css
+|   +---demo
+|   +---img
+|   |   \---faces
+|   +---js
+|   |   +---core
+|   |   \---plugins
+|   +---morris
+|   |   +---examples
+|   |   |   \---lib
+|   |   +---less
+|   |   +---lib
+|   |   \---spec
+|   |       +---lib
+|   |       |   +---area
+|   |       |   +---bar
+|   |       |   +---donut
+|   |       |   +---grid
+|   |       |   \---line
+|   |       +---support
+|   |       \---viz
+|   |           \---exemplary
+|   \---scss
+|       \---material-dashboard
+|           +---bootstrap
+|           |   \---scss
+|           |       +---mixins
+|           |       \---utilities
+|           +---cards
+|           +---mixins
+|           +---plugins
+|           \---variables
++---EmployeePortal
+|   +---assets
+|   |   +---favicon
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       |       +---forms
+|   |       |       +---helpers
+|   |       |       +---mixins
+|   |       |       +---utilities
+|   |       |       \---vendor
+|   |       +---chart-js-3.3.1
+|   |       |   \---chunks
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       +---sparklines
+|   |       \---swiperjs-6.6.2
+|   +---config
+|   +---files
+|   |   \---att
+|   +---getdata
+|   \---inc
++---EmployeePortal_20230503
+|   +---assets
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       +---chart-js-3.3.1
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       \---sparklines
+|   +---config
+|   +---files
+|   |   \---att
+|   +---getdata
+|   \---inc
++---EmployeePortal_20230612
+|   +---assets
+|   |   +---favicon
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       |       +---forms
+|   |       |       +---helpers
+|   |       |       +---mixins
+|   |       |       +---utilities
+|   |       |       \---vendor
+|   |       +---chart-js-3.3.1
+|   |       |   \---chunks
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       +---sparklines
+|   |       \---swiperjs-6.6.2
+|   +---assets_20230417
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       +---chart-js-3.3.1
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       \---sparklines
+|   +---assets_20230418
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       +---chart-js-3.3.1
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       \---sparklines
+|   +---config
+|   +---files
+|   |   \---att
+|   +---getdata
+|   \---inc
++---EmployeePortal_20230719
+|   +---assets
+|   |   +---favicon
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       |       +---forms
+|   |       |       +---helpers
+|   |       |       +---mixins
+|   |       |       +---utilities
+|   |       |       \---vendor
+|   |       +---chart-js-3.3.1
+|   |       |   \---chunks
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       +---sparklines
+|   |       \---swiperjs-6.6.2
+|   +---config
+|   +---files
+|   |   \---att
+|   +---getdata
+|   \---inc
++---excel
++---export_mod
+|   +---common
+|   +---pages
+|   |   +---admin
+|   |   +---agent
+|   |   +---buyer
+|   |   +---cdo
+|   |   +---chalan_vat
+|   |   +---commercial
+|   |   +---commercial_4-1-2023
+|   |   +---commercial_backup_11_06_2023
+|   |   +---commercial_old
+|   |   +---damage_report
+|   |   +---ddo
+|   |   +---dealer
+|   |   +---dealer_backup
+|   |   +---do
+|   |   +---double_jv
+|   |   +---do_backup
+|   |   +---edit_wo
+|   |   +---factory
+|   |   +---foc
+|   |   +---fr
+|   |   +---ido
+|   |   +---ims
+|   |   +---item_info
+|   |   +---main
+|   |   |   +---assets
+|   |   |   |   +---css
+|   |   |   |   |   +---apps
+|   |   |   |   |   +---authentication
+|   |   |   |   |   +---components
+|   |   |   |   |   |   +---cards
+|   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   \---timeline
+|   |   |   |   |   +---dashboard
+|   |   |   |   |   +---elements
+|   |   |   |   |   +---forms
+|   |   |   |   |   +---pages
+|   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   +---error
+|   |   |   |   |   |   +---faq
+|   |   |   |   |   |   \---privacy
+|   |   |   |   |   +---tables
+|   |   |   |   |   +---users
+|   |   |   |   |   \---widgets
+|   |   |   |   +---img
+|   |   |   |   \---js
+|   |   |   |       +---apps
+|   |   |   |       +---authentication
+|   |   |   |       +---clipboard
+|   |   |   |       +---components
+|   |   |   |       |   +---notification
+|   |   |   |       |   \---session-timeout
+|   |   |   |       +---dashboard
+|   |   |   |       +---elements
+|   |   |   |       +---forms
+|   |   |   |       |   \---bootstrap_validation
+|   |   |   |       +---ie11fix
+|   |   |   |       +---libs
+|   |   |   |       +---pages
+|   |   |   |       |   +---coming-soon
+|   |   |   |       |   \---faq
+|   |   |   |       +---users
+|   |   |   |       \---widgets
+|   |   |   +---bootstrap
+|   |   |   |   +---css
+|   |   |   |   \---js
+|   |   |   \---plugins
+|   |   |       +---animate
+|   |   |       +---apex
+|   |   |       +---autocomplete
+|   |   |       +---blockui
+|   |   |       +---bootstrap-maxlength
+|   |   |       +---bootstrap-range-Slider
+|   |   |       +---bootstrap-select
+|   |   |       +---bootstrap-touchspin
+|   |   |       +---countdown
+|   |   |       +---counter
+|   |   |       +---drag-and-drop
+|   |   |       |   \---dragula
+|   |   |       +---dropify
+|   |   |       |   \---fonts
+|   |   |       +---editors
+|   |   |       |   +---markdown
+|   |   |       |   \---quill
+|   |   |       +---file-upload
+|   |   |       +---flatpickr
+|   |   |       +---font-icons
+|   |   |       |   \---fontawesome
+|   |   |       |       +---css
+|   |   |       |       \---webfonts
+|   |   |       +---fullcalendar
+|   |   |       +---highlight
+|   |   |       |   \---styles
+|   |   |       +---input-mask
+|   |   |       +---jquery-step
+|   |   |       +---jquery-ui
+|   |   |       |   \---images
+|   |   |       +---jvector
+|   |   |       |   +---africa
+|   |   |       |   +---asia
+|   |   |       |   +---continents
+|   |   |       |   +---europe
+|   |   |       |   +---north_america
+|   |   |       |   +---oceania
+|   |   |       |   +---south-america
+|   |   |       |   \---worldmap_script
+|   |   |       +---lightbox
+|   |   |       |   \---default-skin
+|   |   |       +---loaders
+|   |   |       +---notification
+|   |   |       |   \---snackbar
+|   |   |       +---noUiSlider
+|   |   |       +---perfect-scrollbar
+|   |   |       +---pricing-table
+|   |   |       |   \---css
+|   |   |       +---select2
+|   |   |       +---sweetalerts
+|   |   |       +---table
+|   |   |       |   \---datatable
+|   |   |       |       \---button-ext
+|   |   |       +---tagInput
+|   |   |       \---treeview
+|   |   +---pi
+|   |   +---po
+|   |   +---pos
+|   |   |   +---css
+|   |   |   +---fonts
+|   |   |   +---functions
+|   |   |   \---js
+|   |   +---product
+|   |   +---product_manage
+|   |   +---raw_input
+|   |   +---raw_material_manage
+|   |   +---report
+|   |   +---revise
+|   |   +---salesReturn
+|   |   +---setup
+|   |   +---setup_backup
+|   |   +---user_management
+|   |   +---vehicle
+|   |   +---vendor
+|   |   +---wo
+|   |   +---workorder
+|   |   +---wo_14_04_21
+|   |   +---wo_backup
+|   |   +---wo_ch
+|   |   \---wo_sample
+|   +---support
+|   \---template
++---home
+|   +---files
+|   \---module_icon
++---hrm_mod
+|   +---att_api
+|   +---classes
+|   +---clouderp_api
+|   +---common
+|   +---config
+|   +---css
+|   |   \---images
+|   +---GBox
+|   +---images
+|   +---img
+|   +---js
+|   +---pages
+|   |   +---addin_att
+|   |   |   \---Excel
+|   |   +---admin
+|   |   +---asset_old
+|   |   |   +---bootstrap
+|   |   |   +---sweetalert
+|   |   |   \---sweetalerts
+|   |   +---attendance_roster
+|   |   +---attendence
+|   |   +---att_api
+|   |   +---bhaiya_att_api
+|   |   +---communication
+|   |   +---dealer
+|   |   +---files
+|   |   +---home
+|   |   +---hrm
+|   |   +---inventory
+|   |   +---it_asset
+|   |   |   +---bootstrap
+|   |   |   +---sweetalert
+|   |   |   \---sweetalerts
+|   |   +---jobCard
+|   |   +---leave
+|   |   +---letter_report
+|   |   |   \---assets
+|   |   |       +---css
+|   |   |       +---img
+|   |   |       |   \---profiles
+|   |   |       +---js
+|   |   |       \---plugins
+|   |   |           +---bootstrap-tagsinput
+|   |   |           \---fontawesome
+|   |   |               \---css
+|   |   +---main
+|   |   +---monthly_log
+|   |   +---new_bill
+|   |   +---organogram
+|   |   |   \---jquery-orgchart-master
+|   |   |       \---demo
+|   |   +---payroll
+|   |   +---payroll_report
+|   |   |   +---images
+|   |   |   \---jquery-orgchart-master
+|   |   |       \---demo
+|   |   +---report
+|   |   |   \---images
+|   |   +---requisition
+|   |   +---roster
+|   |   \---setup
+|   +---pages_old
+|   |   +---addin_att
+|   |   |   \---Excel
+|   |   +---admin
+|   |   +---attendance_roster
+|   |   +---attendence
+|   |   +---dealer
+|   |   +---home
+|   |   +---hrm
+|   |   +---inventory
+|   |   +---leave
+|   |   +---main
+|   |   +---payroll
+|   |   +---report
+|   |   |   \---images
+|   |   +---requisition
+|   |   +---roster
+|   |   \---setup
+|   +---pic
+|   |   +---gardian
+|   |   +---nid
+|   |   +---nominnee
+|   |   +---passport
+|   |   +---payroll
+|   |   +---staff
+|   |   \---tin
+|   \---template
++---hrm_mod_20230503
+|   +---classes
+|   +---common
+|   +---config
+|   +---css
+|   |   \---images
+|   +---GBox
+|   +---images
+|   +---img
+|   +---js
+|   +---pages
+|   |   +---addin_att
+|   |   |   \---Excel
+|   |   +---admin
+|   |   +---asset_old
+|   |   |   +---bootstrap
+|   |   |   +---sweetalert
+|   |   |   \---sweetalerts
+|   |   +---attendance_roster
+|   |   +---attendence
+|   |   +---att_api
+|   |   +---dealer
+|   |   +---files
+|   |   +---home
+|   |   +---hrm
+|   |   +---inventory
+|   |   +---it_asset
+|   |   |   +---bootstrap
+|   |   |   +---sweetalert
+|   |   |   \---sweetalerts
+|   |   +---jobCard
+|   |   +---leave
+|   |   +---main
+|   |   +---payroll
+|   |   +---payroll_report
+|   |   |   +---images
+|   |   |   \---jquery-orgchart-master
+|   |   |       \---demo
+|   |   +---report
+|   |   |   \---images
+|   |   +---requisition
+|   |   +---roster
+|   |   \---setup
+|   +---pages_old
+|   |   +---addin_att
+|   |   |   \---Excel
+|   |   +---admin
+|   |   +---attendance_roster
+|   |   +---attendence
+|   |   +---dealer
+|   |   +---home
+|   |   +---hrm
+|   |   +---inventory
+|   |   +---leave
+|   |   +---main
+|   |   +---payroll
+|   |   +---report
+|   |   |   \---images
+|   |   +---requisition
+|   |   +---roster
+|   |   \---setup
+|   +---pic
+|   |   +---gardian
+|   |   +---nid
+|   |   +---nominnee
+|   |   +---passport
+|   |   +---payroll
+|   |   +---staff
+|   |   \---tin
+|   \---template
++---images
+|   +---icons
+|   \---user
++---lc_mod
+|   +---pages
+|   |   +---admin
+|   |   +---comparison_report
+|   |   +---excel_lib
+|   |   |   \---php-excel-reader
+|   |   +---foreign_currency
+|   |   +---HandCash
+|   |   +---item
+|   |   +---item_info
+|   |   +---lc
+|   |   +---lc_grn
+|   |   +---lc_grn_backup_with_bank_payment
+|   |   +---lc_pay
+|   |   +---lc_pay_backup
+|   |   +---lc_pay_recheck
+|   |   +---loan_problem
+|   |   +---main
+|   |   |   +---assets
+|   |   |   |   +---css
+|   |   |   |   |   +---apps
+|   |   |   |   |   +---authentication
+|   |   |   |   |   +---components
+|   |   |   |   |   |   +---cards
+|   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   \---timeline
+|   |   |   |   |   +---dashboard
+|   |   |   |   |   +---elements
+|   |   |   |   |   +---forms
+|   |   |   |   |   +---pages
+|   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   +---error
+|   |   |   |   |   |   +---faq
+|   |   |   |   |   |   \---privacy
+|   |   |   |   |   +---tables
+|   |   |   |   |   +---users
+|   |   |   |   |   \---widgets
+|   |   |   |   +---img
+|   |   |   |   \---js
+|   |   |   |       +---apps
+|   |   |   |       +---authentication
+|   |   |   |       +---clipboard
+|   |   |   |       +---components
+|   |   |   |       |   +---notification
+|   |   |   |       |   \---session-timeout
+|   |   |   |       +---dashboard
+|   |   |   |       +---elements
+|   |   |   |       +---forms
+|   |   |   |       |   \---bootstrap_validation
+|   |   |   |       +---ie11fix
+|   |   |   |       +---libs
+|   |   |   |       +---pages
+|   |   |   |       |   +---coming-soon
+|   |   |   |       |   \---faq
+|   |   |   |       +---users
+|   |   |   |       \---widgets
+|   |   |   +---bootstrap
+|   |   |   |   +---css
+|   |   |   |   \---js
+|   |   |   \---plugins
+|   |   |       +---animate
+|   |   |       +---apex
+|   |   |       +---autocomplete
+|   |   |       +---blockui
+|   |   |       +---bootstrap-maxlength
+|   |   |       +---bootstrap-range-Slider
+|   |   |       +---bootstrap-select
+|   |   |       +---bootstrap-touchspin
+|   |   |       +---countdown
+|   |   |       +---counter
+|   |   |       +---drag-and-drop
+|   |   |       |   \---dragula
+|   |   |       +---dropify
+|   |   |       |   \---fonts
+|   |   |       +---editors
+|   |   |       |   +---markdown
+|   |   |       |   \---quill
+|   |   |       +---file-upload
+|   |   |       +---flatpickr
+|   |   |       +---font-icons
+|   |   |       |   \---fontawesome
+|   |   |       |       +---css
+|   |   |       |       \---webfonts
+|   |   |       +---fullcalendar
+|   |   |       +---highlight
+|   |   |       |   \---styles
+|   |   |       +---input-mask
+|   |   |       +---jquery-step
+|   |   |       +---jquery-ui
+|   |   |       |   \---images
+|   |   |       +---jvector
+|   |   |       |   +---africa
+|   |   |       |   +---asia
+|   |   |       |   +---continents
+|   |   |       |   +---europe
+|   |   |       |   +---north_america
+|   |   |       |   +---oceania
+|   |   |       |   +---south-america
+|   |   |       |   \---worldmap_script
+|   |   |       +---lightbox
+|   |   |       |   \---default-skin
+|   |   |       +---loaders
+|   |   |       +---notification
+|   |   |       |   \---snackbar
+|   |   |       +---noUiSlider
+|   |   |       +---perfect-scrollbar
+|   |   |       +---pricing-table
+|   |   |       |   \---css
+|   |   |       +---select2
+|   |   |       +---sweetalerts
+|   |   |       +---table
+|   |   |       |   \---datatable
+|   |   |       |       \---button-ext
+|   |   |       +---tagInput
+|   |   |       \---treeview
+|   |   +---mrsp
+|   |   +---ob
+|   |   +---po
+|   |   +---po_bill
+|   |   +---po_recheck
+|   |   +---product
+|   |   +---report
+|   |   +---setup
+|   |   \---vendor
+|   +---support
+|   \---template
++---lc_mod_rony
+|   +---pages
+|   |   +---admin
+|   |   +---comparison_report
+|   |   +---excel_lib
+|   |   |   \---php-excel-reader
+|   |   +---foreign_currency
+|   |   +---HandCash
+|   |   +---item
+|   |   +---item_info
+|   |   +---lc
+|   |   +---lc_grn
+|   |   +---lc_grn_backup_with_bank_payment
+|   |   +---lc_pay
+|   |   +---lc_pay_backup
+|   |   +---lc_pay_recheck
+|   |   +---loan_problem
+|   |   +---main
+|   |   |   +---assets
+|   |   |   |   +---css
+|   |   |   |   |   +---apps
+|   |   |   |   |   +---authentication
+|   |   |   |   |   +---components
+|   |   |   |   |   |   +---cards
+|   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   \---timeline
+|   |   |   |   |   +---dashboard
+|   |   |   |   |   +---elements
+|   |   |   |   |   +---forms
+|   |   |   |   |   +---pages
+|   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   +---error
+|   |   |   |   |   |   +---faq
+|   |   |   |   |   |   \---privacy
+|   |   |   |   |   +---tables
+|   |   |   |   |   +---users
+|   |   |   |   |   \---widgets
+|   |   |   |   +---img
+|   |   |   |   \---js
+|   |   |   |       +---apps
+|   |   |   |       +---authentication
+|   |   |   |       +---clipboard
+|   |   |   |       +---components
+|   |   |   |       |   +---notification
+|   |   |   |       |   \---session-timeout
+|   |   |   |       +---dashboard
+|   |   |   |       +---elements
+|   |   |   |       +---forms
+|   |   |   |       |   \---bootstrap_validation
+|   |   |   |       +---ie11fix
+|   |   |   |       +---libs
+|   |   |   |       +---pages
+|   |   |   |       |   +---coming-soon
+|   |   |   |       |   \---faq
+|   |   |   |       +---users
+|   |   |   |       \---widgets
+|   |   |   +---bootstrap
+|   |   |   |   +---css
+|   |   |   |   \---js
+|   |   |   \---plugins
+|   |   |       +---animate
+|   |   |       +---apex
+|   |   |       +---autocomplete
+|   |   |       +---blockui
+|   |   |       +---bootstrap-maxlength
+|   |   |       +---bootstrap-range-Slider
+|   |   |       +---bootstrap-select
+|   |   |       +---bootstrap-touchspin
+|   |   |       +---countdown
+|   |   |       +---counter
+|   |   |       +---drag-and-drop
+|   |   |       |   \---dragula
+|   |   |       +---dropify
+|   |   |       |   \---fonts
+|   |   |       +---editors
+|   |   |       |   +---markdown
+|   |   |       |   \---quill
+|   |   |       +---file-upload
+|   |   |       +---flatpickr
+|   |   |       +---font-icons
+|   |   |       |   \---fontawesome
+|   |   |       |       +---css
+|   |   |       |       \---webfonts
+|   |   |       +---fullcalendar
+|   |   |       +---highlight
+|   |   |       |   \---styles
+|   |   |       +---input-mask
+|   |   |       +---jquery-step
+|   |   |       +---jquery-ui
+|   |   |       |   \---images
+|   |   |       +---jvector
+|   |   |       |   +---africa
+|   |   |       |   +---asia
+|   |   |       |   +---continents
+|   |   |       |   +---europe
+|   |   |       |   +---north_america
+|   |   |       |   +---oceania
+|   |   |       |   +---south-america
+|   |   |       |   \---worldmap_script
+|   |   |       +---lightbox
+|   |   |       |   \---default-skin
+|   |   |       +---loaders
+|   |   |       +---notification
+|   |   |       |   \---snackbar
+|   |   |       +---noUiSlider
+|   |   |       +---perfect-scrollbar
+|   |   |       +---pricing-table
+|   |   |       |   \---css
+|   |   |       +---select2
+|   |   |       +---sweetalerts
+|   |   |       +---table
+|   |   |       |   \---datatable
+|   |   |       |       \---button-ext
+|   |   |       +---tagInput
+|   |   |       \---treeview
+|   |   +---mrsp
+|   |   +---ob
+|   |   +---po
+|   |   +---po_bill
+|   |   +---po_recheck
+|   |   +---product
+|   |   +---report
+|   |   +---setup
+|   |   \---vendor
+|   +---support
+|   \---template
++---licence_mod
+|   +---common
+|   +---css
+|   +---pages
+|   |   +---attachments
+|   |   +---license_documentation
+|   |   +---license_management
+|   |   +---main
+|   |   +---report
+|   |   \---setup
+|   \---template
++---loan_mod
+|   +---common
+|   +---css
+|   +---pages
+|   |   +---advance
+|   |   +---asset
+|   |   +---asset_issue
+|   |   +---asset_rec
+|   |   +---dep
+|   |   +---fixed_asset
+|   |   +---inventory
+|   |   +---item_info
+|   |   +---loan
+|   |   +---main
+|   |   +---po
+|   |   +---register
+|   |   \---report
+|   \---template
++---login
+|   \---pages
+|       \---main
++---logo
+|   \---bg_image
++---logo20230206
++---MhafuzPanel
+|   +---assets
+|   |   +---css
+|   |   +---js
+|   |   +---support
+|   |   \---template
+|   +---common
+|   +---pages
+|   |   +---accounts
+|   |   +---admin
+|   |   +---chalan
+|   |   +---dealer
+|   |   +---dealer_setup
+|   |   +---depot
+|   |   +---home
+|   |   +---hrm
+|   |   +---ido
+|   |   +---inventory
+|   |   +---inventory_setup
+|   |   +---item
+|   |   +---item_info
+|   |   +---ledger
+|   |   +---main
+|   |   +---mis
+|   |   +---ob
+|   |   +---other_issue
+|   |   +---production
+|   |   +---product_manage_hold
+|   |   +---purchase
+|   |   +---report
+|   |   |   \---images
+|   |   +---reprocess
+|   |   +---setup
+|   |   +---sr
+|   |   +---transfer
+|   |   +---user_management
+|   |   +---user_management_old
+|   |   \---vendor_setup
+|   \---template
++---MhafuzPanel20230207
+|   +---common
+|   +---pages
+|   |   +---accounts
+|   |   +---admin
+|   |   +---chalan
+|   |   +---dealer
+|   |   +---dealer_setup
+|   |   +---depot
+|   |   +---home
+|   |   +---hrm
+|   |   +---ido
+|   |   +---inventory
+|   |   +---inventory_setup
+|   |   +---item
+|   |   +---item_info
+|   |   +---ledger
+|   |   +---main
+|   |   +---mis
+|   |   +---ob
+|   |   +---other_issue
+|   |   +---production
+|   |   +---product_manage_hold
+|   |   +---purchase
+|   |   +---report
+|   |   |   \---images
+|   |   +---reprocess
+|   |   +---setup
+|   |   +---sr
+|   |   +---transfer
+|   |   +---user_management
+|   |   +---user_management_old
+|   |   \---vendor_setup
+|   \---template
++---MhafuzPanel_20230413
+|   +---common
+|   +---pages
+|   |   +---accounts
+|   |   +---admin
+|   |   +---chalan
+|   |   +---dealer
+|   |   +---dealer_setup
+|   |   +---depot
+|   |   +---home
+|   |   +---hrm
+|   |   +---ido
+|   |   +---inventory
+|   |   +---inventory_setup
+|   |   +---item
+|   |   +---item_info
+|   |   +---ledger
+|   |   +---main
+|   |   +---mis
+|   |   +---ob
+|   |   +---other_issue
+|   |   +---production
+|   |   +---product_manage_hold
+|   |   +---purchase
+|   |   +---report
+|   |   |   \---images
+|   |   +---reprocess
+|   |   +---setup
+|   |   +---sr
+|   |   +---transfer
+|   |   +---user_management
+|   |   +---user_management_old
+|   |   \---vendor_setup
+|   \---template
++---mis_mod
+|   +---common
+|   +---css
+|   |   \---images
+|   +---pages
+|   |   +---accounts
+|   |   +---admin
+|   |   |   \---vendor_notice
+|   |   +---chalan
+|   |   +---common
+|   |   +---customer_notice
+|   |   +---dealer
+|   |   +---dealer_setup
+|   |   +---depot
+|   |   +---error
+|   |   +---home
+|   |   +---hrm
+|   |   +---ido
+|   |   +---inventory
+|   |   +---inventory_setup
+|   |   +---item
+|   |   +---item_info
+|   |   +---kpi
+|   |   +---ledger
+|   |   +---main
+|   |   +---mis
+|   |   +---ob
+|   |   +---other_issue
+|   |   +---pa
+|   |   +---page_design
+|   |   +---page_type
+|   |   +---production
+|   |   +---product_manage_hold
+|   |   +---purchase
+|   |   +---purchase_return
+|   |   +---report
+|   |   |   \---images
+|   |   +---reprocess
+|   |   +---sales_return
+|   |   +---sec_mod
+|   |   +---setup
+|   |   +---sr
+|   |   +---transfer
+|   |   +---user_management
+|   |   +---user_management_old
+|   |   +---vendor_notice
+|   |   \---vendor_setup
+|   \---template
++---mr
++---pharma_mod
+|   +---common
+|   +---css
+|   +---pages
+|   |   +---advance
+|   |   +---asset
+|   |   +---asset_issue
+|   |   +---asset_rec
+|   |   +---dep
+|   |   +---fixed_asset
+|   |   +---inventory
+|   |   +---item_info
+|   |   +---loan
+|   |   +---main
+|   |   +---po
+|   |   +---register
+|   |   +---report
+|   |   \---wo
+|   |       \---TCPDF
+|   |           \---TCPDF-main
+|   |               +---config
+|   |               +---examples
+|   |               |   +---barcodes
+|   |               |   +---config
+|   |               |   +---data
+|   |               |   |   \---cert
+|   |               |   +---images
+|   |               |   \---lang
+|   |               +---fonts
+|   |               |   +---ae_fonts_2.0
+|   |               |   +---dejavu-fonts-ttf-2.33
+|   |               |   +---dejavu-fonts-ttf-2.34
+|   |               |   +---freefont-20100919
+|   |               |   \---freefont-20120503
+|   |               +---include
+|   |               |   \---barcodes
+|   |               \---tools
+|   \---template
++---pos_mod
+|   +---pages
+|   |   +---admin
+|   |   +---blend_sheet
+|   |   +---blend_sheet_old
+|   |   |   \---blend_sheet
+|   |   +---buyer
+|   |   +---chalan_report
+|   |   +---damage_report
+|   |   |   \---do
+|   |   +---depot_transfer
+|   |   +---depot_transfer_090123
+|   |   +---do
+|   |   |   +---bootstrap
+|   |   |   \---invoice
+|   |   |       \---bootstrap
+|   |   +---do_pos
+|   |   +---edit_wo
+|   |   +---factory
+|   |   +---fr
+|   |   +---fr_old
+|   |   +---ido
+|   |   +---inventory_journal
+|   |   +---item_info
+|   |   +---item_info_100123
+|   |   +---local_purchase
+|   |   +---main
+|   |   |   +---assets
+|   |   |   |   +---css
+|   |   |   |   |   +---apps
+|   |   |   |   |   +---authentication
+|   |   |   |   |   +---components
+|   |   |   |   |   |   +---cards
+|   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   \---timeline
+|   |   |   |   |   +---dashboard
+|   |   |   |   |   +---elements
+|   |   |   |   |   +---forms
+|   |   |   |   |   +---pages
+|   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   +---error
+|   |   |   |   |   |   +---faq
+|   |   |   |   |   |   \---privacy
+|   |   |   |   |   +---tables
+|   |   |   |   |   +---users
+|   |   |   |   |   \---widgets
+|   |   |   |   +---img
+|   |   |   |   \---js
+|   |   |   |       +---apps
+|   |   |   |       +---authentication
+|   |   |   |       +---clipboard
+|   |   |   |       +---components
+|   |   |   |       |   +---notification
+|   |   |   |       |   \---session-timeout
+|   |   |   |       +---dashboard
+|   |   |   |       +---elements
+|   |   |   |       +---forms
+|   |   |   |       |   \---bootstrap_validation
+|   |   |   |       +---ie11fix
+|   |   |   |       +---libs
+|   |   |   |       +---pages
+|   |   |   |       |   +---coming-soon
+|   |   |   |       |   \---faq
+|   |   |   |       +---users
+|   |   |   |       \---widgets
+|   |   |   \---bootstrap
+|   |   |       +---css
+|   |   |       \---js
+|   |   +---mr
+|   |   +---mr_old
+|   |   +---ob
+|   |   +---odo
+|   |   +---other_issue
+|   |   +---other_receive
+|   |   +---other_receive_20230922
+|   |   +---other_receive_black_tea
+|   |   +---other_sales
+|   |   |   \---pr
+|   |   +---pos
+|   |   |   +---css
+|   |   |   +---fonts
+|   |   |   +---functions
+|   |   |   \---js
+|   |   +---po_receiving
+|   |   |   \---chm
+|   |   +---po_wo
+|   |   |   \---chosen
+|   |   +---pr
+|   |   |   \---chm
+|   |   +---price_setup
+|   |   +---production
+|   |   +---production_issue
+|   |   +---production_issue_old
+|   |   +---production_receive
+|   |   +---product_manage
+|   |   +---pr_black_tea
+|   |   |   \---chm
+|   |   +---pr_black_tea_new
+|   |   |   \---chm
+|   |   +---pr_packing_mat
+|   |   |   \---chm
+|   |   +---purchase_return
+|   |   +---purchase_returned
+|   |   +---purchase_returns
+|   |   +---qc_inspection
+|   |   +---raw_material_manage
+|   |   +---raw_tea
+|   |   +---recipe
+|   |   +---report
+|   |   +---reprocessing
+|   |   +---reprocessings
+|   |   +---reprocessing_8112021
+|   |   +---salesReturn
+|   |   +---sales_return
+|   |   +---SCS
+|   |   +---service
+|   |   +---setup
+|   |   +---tea
+|   |   +---template
+|   |   +---wh_transfer
+|   |   +---wo
+|   |   +---workorder
+|   |   \---ws
+|   +---support
+|   \---template
++---pos_mod_20230922
+|   +---pages
+|   |   +---admin
+|   |   +---blend_sheet
+|   |   +---blend_sheet_old
+|   |   |   \---blend_sheet
+|   |   +---buyer
+|   |   +---chalan_report
+|   |   +---damage_report
+|   |   |   \---do
+|   |   +---depot_transfer
+|   |   +---depot_transfer_090123
+|   |   +---do
+|   |   |   +---bootstrap
+|   |   |   \---invoice
+|   |   |       \---bootstrap
+|   |   +---edit_wo
+|   |   +---factory
+|   |   +---fr
+|   |   +---fr_old
+|   |   +---ido
+|   |   +---inventory_journal
+|   |   +---item_info
+|   |   +---item_info_100123
+|   |   +---local_purchase
+|   |   +---main
+|   |   |   +---assets
+|   |   |   |   +---css
+|   |   |   |   |   +---apps
+|   |   |   |   |   +---authentication
+|   |   |   |   |   +---components
+|   |   |   |   |   |   +---cards
+|   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   \---timeline
+|   |   |   |   |   +---dashboard
+|   |   |   |   |   +---elements
+|   |   |   |   |   +---forms
+|   |   |   |   |   +---pages
+|   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   +---error
+|   |   |   |   |   |   +---faq
+|   |   |   |   |   |   \---privacy
+|   |   |   |   |   +---tables
+|   |   |   |   |   +---users
+|   |   |   |   |   \---widgets
+|   |   |   |   +---img
+|   |   |   |   \---js
+|   |   |   |       +---apps
+|   |   |   |       +---authentication
+|   |   |   |       +---clipboard
+|   |   |   |       +---components
+|   |   |   |       |   +---notification
+|   |   |   |       |   \---session-timeout
+|   |   |   |       +---dashboard
+|   |   |   |       +---elements
+|   |   |   |       +---forms
+|   |   |   |       |   \---bootstrap_validation
+|   |   |   |       +---ie11fix
+|   |   |   |       +---libs
+|   |   |   |       +---pages
+|   |   |   |       |   +---coming-soon
+|   |   |   |       |   \---faq
+|   |   |   |       +---users
+|   |   |   |       \---widgets
+|   |   |   \---bootstrap
+|   |   |       +---css
+|   |   |       \---js
+|   |   +---mr
+|   |   +---mr_old
+|   |   +---ob
+|   |   +---odo
+|   |   +---other_issue
+|   |   +---other_receive
+|   |   +---other_receive_black_tea
+|   |   +---other_sales
+|   |   |   \---pr
+|   |   +---pos
+|   |   |   +---css
+|   |   |   +---fonts
+|   |   |   +---functions
+|   |   |   \---js
+|   |   +---po_receiving
+|   |   |   \---chm
+|   |   +---po_wo
+|   |   |   \---chosen
+|   |   +---pr
+|   |   |   \---chm
+|   |   +---price_setup
+|   |   +---production
+|   |   +---production_issue
+|   |   +---production_issue_old
+|   |   +---production_receive
+|   |   +---product_manage
+|   |   +---pr_black_tea
+|   |   |   \---chm
+|   |   +---pr_black_tea_new
+|   |   |   \---chm
+|   |   +---pr_packing_mat
+|   |   |   \---chm
+|   |   +---purchase_return
+|   |   +---purchase_returned
+|   |   +---purchase_returns
+|   |   +---qc_inspection
+|   |   +---raw_material_manage
+|   |   +---raw_tea
+|   |   +---recipe
+|   |   +---report
+|   |   +---reprocessing
+|   |   +---reprocessings
+|   |   +---reprocessing_8112021
+|   |   +---salesReturn
+|   |   +---sales_return
+|   |   +---SCS
+|   |   +---setup
+|   |   +---tea
+|   |   +---template
+|   |   +---wh_transfer
+|   |   +---wo
+|   |   +---workorder
+|   |   \---ws
+|   +---support
+|   \---template
++---pos_mod_Mahir
+|   +---acc_mod
+|   |   +---common
+|   |   |   \---js
+|   |   +---pages
+|   |   |   +---aging_report
+|   |   |   +---coa
+|   |   |   +---files
+|   |   |   +---financial_report
+|   |   |   +---fixed_asset
+|   |   |   +---images
+|   |   |   +---ledger
+|   |   |   +---ledger_1
+|   |   |   +---ledger_backup
+|   |   |   +---po_payment
+|   |   |   +---so_receipt
+|   |   |   +---so_receipt_golden
+|   |   |   \---trial_balance
+|   |   \---template
+|   +---apps
+|   |   +---assets
+|   |   |   +---img
+|   |   |   +---js
+|   |   |   +---scss
+|   |   |   \---vendor
+|   |   |       +---bootstrap-5
+|   |   |       |   +---js
+|   |   |       |   \---scss
+|   |   |       |       +---forms
+|   |   |       |       +---helpers
+|   |   |       |       +---mixins
+|   |   |       |       +---utilities
+|   |   |       |       \---vendor
+|   |   |       +---chart-js-3.3.1
+|   |   |       |   \---chunks
+|   |   |       +---daterangepicker
+|   |   |       +---nouislider
+|   |   |       +---progressbar-js
+|   |   |       +---sparklines
+|   |   |       \---swiperjs-6.6.2
+|   |   +---config
+|   |   +---files
+|   |   |   \---att
+|   |   \---inc
+|   +---assets
+|   |   +---css
+|   |   +---fancy
+|   |   +---GBox
+|   |   +---images
+|   |   |   \---login
+|   |   +---js
+|   |   +---support
+|   |   \---template
+|   +---asset_mod
+|   |   +---common
+|   |   +---css
+|   |   +---pages
+|   |   |   +---asset
+|   |   |   +---asset_issue
+|   |   |   +---asset_rec
+|   |   |   +---asset_register
+|   |   |   +---dep
+|   |   |   +---fixed_asset
+|   |   |   +---item_info
+|   |   |   +---main
+|   |   |   +---po
+|   |   |   +---register
+|   |   |   \---report
+|   |   \---template
+|   +---bill_mod
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---bill
+|   |   |   +---delivery
+|   |   |   +---main
+|   |   |   +---mr
+|   |   |   +---po
+|   |   |   +---po_backup
+|   |   |   +---po_foreign
+|   |   |   +---po_old
+|   |   |   +---report
+|   |   |   +---return
+|   |   |   +---return22
+|   |   |   +---rma_report
+|   |   |   +---setup
+|   |   |   |   \---summer
+|   |   |   |       +---font
+|   |   |   |       +---lang
+|   |   |   |       \---plugin
+|   |   |   |           +---databasic
+|   |   |   |           +---hello
+|   |   |   |           \---specialchars
+|   |   |   +---task
+|   |   |   +---task_report
+|   |   |   +---vendor_report
+|   |   |   \---workorder
+|   |   +---support
+|   |   \---template
+|   +---crm_mod
+|   |   +---common
+|   |   +---pages
+|   |   |   +---assign_contact_person
+|   |   |   +---assign_lead_person
+|   |   |   +---campaign_management
+|   |   |   +---communication
+|   |   |   +---dealer
+|   |   |   +---employee_list
+|   |   |   +---home
+|   |   |   +---include
+|   |   |   |   \---Style
+|   |   |   +---info_maker
+|   |   |   +---lead
+|   |   |   |   \---imgs
+|   |   |   |       \---company_logo
+|   |   |   +---lead_management
+|   |   |   +---main
+|   |   |   +---org
+|   |   |   |   \---imgs
+|   |   |   |       \---company_logo
+|   |   |   +---report
+|   |   |   +---roll
+|   |   |   +---service
+|   |   |   +---setup
+|   |   |   \---task_management
+|   |   |       \---imgs
+|   |   |           \---task_attachment
+|   |   \---template
+|   +---customer_mod
+|   |   +---common
+|   |   +---css
+|   |   |   \---images
+|   |   +---pages
+|   |   |   +---cdo
+|   |   |   +---dealer
+|   |   |   +---main
+|   |   |   |   +---assets
+|   |   |   |   |   +---css
+|   |   |   |   |   |   +---apps
+|   |   |   |   |   |   +---authentication
+|   |   |   |   |   |   +---components
+|   |   |   |   |   |   |   +---cards
+|   |   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   |   \---timeline
+|   |   |   |   |   |   +---dashboard
+|   |   |   |   |   |   +---elements
+|   |   |   |   |   |   +---forms
+|   |   |   |   |   |   +---pages
+|   |   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   |   +---error
+|   |   |   |   |   |   |   +---faq
+|   |   |   |   |   |   |   \---privacy
+|   |   |   |   |   |   +---tables
+|   |   |   |   |   |   +---users
+|   |   |   |   |   |   \---widgets
+|   |   |   |   |   +---img
+|   |   |   |   |   \---js
+|   |   |   |   |       +---apps
+|   |   |   |   |       +---authentication
+|   |   |   |   |       +---clipboard
+|   |   |   |   |       +---components
+|   |   |   |   |       |   +---notification
+|   |   |   |   |       |   \---session-timeout
+|   |   |   |   |       +---dashboard
+|   |   |   |   |       +---elements
+|   |   |   |   |       +---forms
+|   |   |   |   |       |   \---bootstrap_validation
+|   |   |   |   |       +---ie11fix
+|   |   |   |   |       +---libs
+|   |   |   |   |       +---pages
+|   |   |   |   |       |   +---coming-soon
+|   |   |   |   |       |   \---faq
+|   |   |   |   |       +---users
+|   |   |   |   |       \---widgets
+|   |   |   |   +---bootstrap
+|   |   |   |   |   +---css
+|   |   |   |   |   \---js
+|   |   |   |   \---plugins
+|   |   |   |       +---animate
+|   |   |   |       +---apex
+|   |   |   |       +---autocomplete
+|   |   |   |       +---blockui
+|   |   |   |       +---bootstrap-maxlength
+|   |   |   |       +---bootstrap-range-Slider
+|   |   |   |       +---bootstrap-select
+|   |   |   |       +---bootstrap-touchspin
+|   |   |   |       +---countdown
+|   |   |   |       +---counter
+|   |   |   |       +---drag-and-drop
+|   |   |   |       |   \---dragula
+|   |   |   |       +---dropify
+|   |   |   |       |   \---fonts
+|   |   |   |       +---editors
+|   |   |   |       |   +---markdown
+|   |   |   |       |   \---quill
+|   |   |   |       +---file-upload
+|   |   |   |       +---flatpickr
+|   |   |   |       +---font-icons
+|   |   |   |       |   \---fontawesome
+|   |   |   |       |       +---css
+|   |   |   |       |       \---webfonts
+|   |   |   |       +---fullcalendar
+|   |   |   |       +---highlight
+|   |   |   |       |   \---styles
+|   |   |   |       +---input-mask
+|   |   |   |       +---jquery-step
+|   |   |   |       +---jquery-ui
+|   |   |   |       |   \---images
+|   |   |   |       +---jvector
+|   |   |   |       |   +---africa
+|   |   |   |       |   +---asia
+|   |   |   |       |   +---continents
+|   |   |   |       |   +---europe
+|   |   |   |       |   +---north_america
+|   |   |   |       |   +---oceania
+|   |   |   |       |   +---south-america
+|   |   |   |       |   \---worldmap_script
+|   |   |   |       +---lightbox
+|   |   |   |       |   \---default-skin
+|   |   |   |       +---loaders
+|   |   |   |       +---notification
+|   |   |   |       |   \---snackbar
+|   |   |   |       +---noUiSlider
+|   |   |   |       +---perfect-scrollbar
+|   |   |   |       +---pricing-table
+|   |   |   |       |   \---css
+|   |   |   |       +---select2
+|   |   |   |       +---sweetalerts
+|   |   |   |       +---table
+|   |   |   |       |   \---datatable
+|   |   |   |       |       \---button-ext
+|   |   |   |       +---tagInput
+|   |   |   |       \---treeview
+|   |   |   +---report
+|   |   |   \---wo
+|   |   +---support
+|   |   \---template
+|   +---damage_mod
+|   |   +---css
+|   |   +---greybox
+|   |   +---images
+|   |   +---js
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---buyer
+|   |   |   +---chalan_report
+|   |   |   +---damage_report
+|   |   |   +---dm
+|   |   |   +---do
+|   |   |   +---edit_wo
+|   |   |   +---factory
+|   |   |   +---main
+|   |   |   +---mr
+|   |   |   |   +---production_issue
+|   |   |   |   \---production_receive
+|   |   |   +---ob
+|   |   |   +---odo
+|   |   |   +---other_issue
+|   |   |   +---other_receive
+|   |   |   +---other_sales
+|   |   |   +---pr
+|   |   |   +---production_issue
+|   |   |   +---production_receive
+|   |   |   +---product_manage
+|   |   |   +---raw_material_manage
+|   |   |   +---report
+|   |   |   +---SCS
+|   |   |   +---setup
+|   |   |   +---template
+|   |   |   +---workorder
+|   |   |   \---ws
+|   |   +---pic
+|   |   +---support
+|   |   \---template
+|   +---dashboard_assets
+|   |   +---css
+|   |   +---demo
+|   |   +---img
+|   |   |   \---faces
+|   |   +---js
+|   |   |   +---core
+|   |   |   \---plugins
+|   |   +---morris
+|   |   |   +---examples
+|   |   |   |   \---lib
+|   |   |   +---less
+|   |   |   +---lib
+|   |   |   \---spec
+|   |   |       +---lib
+|   |   |       |   +---area
+|   |   |       |   +---bar
+|   |   |       |   +---donut
+|   |   |       |   +---grid
+|   |   |       |   \---line
+|   |   |       +---support
+|   |   |       \---viz
+|   |   |           \---exemplary
+|   |   \---scss
+|   |       \---material-dashboard
+|   |           +---bootstrap
+|   |           |   \---scss
+|   |           |       +---mixins
+|   |           |       \---utilities
+|   |           +---cards
+|   |           +---mixins
+|   |           +---plugins
+|   |           \---variables
+|   +---EmployeePortal
+|   |   +---assets
+|   |   |   +---favicon
+|   |   |   +---img
+|   |   |   +---js
+|   |   |   +---scss
+|   |   |   \---vendor
+|   |   |       +---bootstrap-5
+|   |   |       |   +---js
+|   |   |       |   \---scss
+|   |   |       |       +---forms
+|   |   |       |       +---helpers
+|   |   |       |       +---mixins
+|   |   |       |       +---utilities
+|   |   |       |       \---vendor
+|   |   |       +---chart-js-3.3.1
+|   |   |       |   \---chunks
+|   |   |       +---daterangepicker
+|   |   |       +---nouislider
+|   |   |       +---progressbar-js
+|   |   |       +---sparklines
+|   |   |       \---swiperjs-6.6.2
+|   |   +---config
+|   |   +---files
+|   |   |   \---att
+|   |   +---getdata
+|   |   \---inc
+|   +---excel
+|   +---export_mod
+|   |   +---common
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---agent
+|   |   |   +---buyer
+|   |   |   +---cdo
+|   |   |   +---chalan_vat
+|   |   |   +---commercial
+|   |   |   +---commercial_4-1-2023
+|   |   |   +---commercial_backup_11_06_2023
+|   |   |   +---commercial_old
+|   |   |   +---damage_report
+|   |   |   +---ddo
+|   |   |   +---dealer
+|   |   |   +---dealer_backup
+|   |   |   +---do
+|   |   |   +---double_jv
+|   |   |   +---do_backup
+|   |   |   +---edit_wo
+|   |   |   +---factory
+|   |   |   +---foc
+|   |   |   +---fr
+|   |   |   +---ido
+|   |   |   +---ims
+|   |   |   +---item_info
+|   |   |   +---main
+|   |   |   |   +---assets
+|   |   |   |   |   +---css
+|   |   |   |   |   |   +---apps
+|   |   |   |   |   |   +---authentication
+|   |   |   |   |   |   +---components
+|   |   |   |   |   |   |   +---cards
+|   |   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   |   \---timeline
+|   |   |   |   |   |   +---dashboard
+|   |   |   |   |   |   +---elements
+|   |   |   |   |   |   +---forms
+|   |   |   |   |   |   +---pages
+|   |   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   |   +---error
+|   |   |   |   |   |   |   +---faq
+|   |   |   |   |   |   |   \---privacy
+|   |   |   |   |   |   +---tables
+|   |   |   |   |   |   +---users
+|   |   |   |   |   |   \---widgets
+|   |   |   |   |   +---img
+|   |   |   |   |   \---js
+|   |   |   |   |       +---apps
+|   |   |   |   |       +---authentication
+|   |   |   |   |       +---clipboard
+|   |   |   |   |       +---components
+|   |   |   |   |       |   +---notification
+|   |   |   |   |       |   \---session-timeout
+|   |   |   |   |       +---dashboard
+|   |   |   |   |       +---elements
+|   |   |   |   |       +---forms
+|   |   |   |   |       |   \---bootstrap_validation
+|   |   |   |   |       +---ie11fix
+|   |   |   |   |       +---libs
+|   |   |   |   |       +---pages
+|   |   |   |   |       |   +---coming-soon
+|   |   |   |   |       |   \---faq
+|   |   |   |   |       +---users
+|   |   |   |   |       \---widgets
+|   |   |   |   +---bootstrap
+|   |   |   |   |   +---css
+|   |   |   |   |   \---js
+|   |   |   |   \---plugins
+|   |   |   |       +---animate
+|   |   |   |       +---apex
+|   |   |   |       +---autocomplete
+|   |   |   |       +---blockui
+|   |   |   |       +---bootstrap-maxlength
+|   |   |   |       +---bootstrap-range-Slider
+|   |   |   |       +---bootstrap-select
+|   |   |   |       +---bootstrap-touchspin
+|   |   |   |       +---countdown
+|   |   |   |       +---counter
+|   |   |   |       +---drag-and-drop
+|   |   |   |       |   \---dragula
+|   |   |   |       +---dropify
+|   |   |   |       |   \---fonts
+|   |   |   |       +---editors
+|   |   |   |       |   +---markdown
+|   |   |   |       |   \---quill
+|   |   |   |       +---file-upload
+|   |   |   |       +---flatpickr
+|   |   |   |       +---font-icons
+|   |   |   |       |   \---fontawesome
+|   |   |   |       |       +---css
+|   |   |   |       |       \---webfonts
+|   |   |   |       +---fullcalendar
+|   |   |   |       +---highlight
+|   |   |   |       |   \---styles
+|   |   |   |       +---input-mask
+|   |   |   |       +---jquery-step
+|   |   |   |       +---jquery-ui
+|   |   |   |       |   \---images
+|   |   |   |       +---jvector
+|   |   |   |       |   +---africa
+|   |   |   |       |   +---asia
+|   |   |   |       |   +---continents
+|   |   |   |       |   +---europe
+|   |   |   |       |   +---north_america
+|   |   |   |       |   +---oceania
+|   |   |   |       |   +---south-america
+|   |   |   |       |   \---worldmap_script
+|   |   |   |       +---lightbox
+|   |   |   |       |   \---default-skin
+|   |   |   |       +---loaders
+|   |   |   |       +---notification
+|   |   |   |       |   \---snackbar
+|   |   |   |       +---noUiSlider
+|   |   |   |       +---perfect-scrollbar
+|   |   |   |       +---pricing-table
+|   |   |   |       |   \---css
+|   |   |   |       +---select2
+|   |   |   |       +---sweetalerts
+|   |   |   |       +---table
+|   |   |   |       |   \---datatable
+|   |   |   |       |       \---button-ext
+|   |   |   |       +---tagInput
+|   |   |   |       \---treeview
+|   |   |   +---pi
+|   |   |   +---po
+|   |   |   +---pos
+|   |   |   |   +---css
+|   |   |   |   +---fonts
+|   |   |   |   +---functions
+|   |   |   |   \---js
+|   |   |   +---product
+|   |   |   +---product_manage
+|   |   |   +---raw_input
+|   |   |   +---raw_material_manage
+|   |   |   +---report
+|   |   |   +---revise
+|   |   |   +---salesReturn
+|   |   |   +---setup
+|   |   |   +---setup_backup
+|   |   |   +---user_management
+|   |   |   +---vehicle
+|   |   |   +---vendor
+|   |   |   +---wo
+|   |   |   +---workorder
+|   |   |   +---wo_14_04_21
+|   |   |   +---wo_backup
+|   |   |   +---wo_ch
+|   |   |   \---wo_sample
+|   |   +---support
+|   |   \---template
+|   +---home
+|   |   +---files
+|   |   \---module_icon
+|   +---hrm_mod
+|   |   +---att_api
+|   |   +---classes
+|   |   +---clouderp_api
+|   |   +---common
+|   |   +---config
+|   |   +---css
+|   |   |   \---images
+|   |   +---GBox
+|   |   +---images
+|   |   +---img
+|   |   +---js
+|   |   +---pages
+|   |   |   +---addin_att
+|   |   |   |   \---Excel
+|   |   |   +---admin
+|   |   |   +---asset_old
+|   |   |   |   +---bootstrap
+|   |   |   |   +---sweetalert
+|   |   |   |   \---sweetalerts
+|   |   |   +---attendance_roster
+|   |   |   +---attendence
+|   |   |   +---att_api
+|   |   |   +---bhaiya_att_api
+|   |   |   +---communication
+|   |   |   +---dealer
+|   |   |   +---files
+|   |   |   +---home
+|   |   |   +---hrm
+|   |   |   +---inventory
+|   |   |   +---it_asset
+|   |   |   |   +---bootstrap
+|   |   |   |   +---sweetalert
+|   |   |   |   \---sweetalerts
+|   |   |   +---jobCard
+|   |   |   +---leave
+|   |   |   +---letter_report
+|   |   |   |   \---assets
+|   |   |   |       +---css
+|   |   |   |       +---img
+|   |   |   |       |   \---profiles
+|   |   |   |       +---js
+|   |   |   |       \---plugins
+|   |   |   |           +---bootstrap-tagsinput
+|   |   |   |           \---fontawesome
+|   |   |   |               \---css
+|   |   |   +---main
+|   |   |   +---monthly_log
+|   |   |   +---new_bill
+|   |   |   +---organogram
+|   |   |   |   \---jquery-orgchart-master
+|   |   |   |       \---demo
+|   |   |   +---payroll
+|   |   |   +---payroll_report
+|   |   |   |   +---images
+|   |   |   |   \---jquery-orgchart-master
+|   |   |   |       \---demo
+|   |   |   +---report
+|   |   |   |   \---images
+|   |   |   +---requisition
+|   |   |   +---roster
+|   |   |   \---setup
+|   |   +---pages_old
+|   |   |   +---addin_att
+|   |   |   |   \---Excel
+|   |   |   +---admin
+|   |   |   +---attendance_roster
+|   |   |   +---attendence
+|   |   |   +---dealer
+|   |   |   +---home
+|   |   |   +---hrm
+|   |   |   +---inventory
+|   |   |   +---leave
+|   |   |   +---main
+|   |   |   +---payroll
+|   |   |   +---report
+|   |   |   |   \---images
+|   |   |   +---requisition
+|   |   |   +---roster
+|   |   |   \---setup
+|   |   +---pic
+|   |   |   +---gardian
+|   |   |   +---nid
+|   |   |   +---nominnee
+|   |   |   +---passport
+|   |   |   +---payroll
+|   |   |   +---staff
+|   |   |   \---tin
+|   |   \---template
+|   +---images
+|   |   +---icons
+|   |   \---user
+|   +---lc_mod
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---comparison_report
+|   |   |   +---excel_lib
+|   |   |   |   \---php-excel-reader
+|   |   |   +---foreign_currency
+|   |   |   +---HandCash
+|   |   |   +---item
+|   |   |   +---item_info
+|   |   |   +---lc
+|   |   |   +---lc_grn
+|   |   |   +---lc_grn_backup_with_bank_payment
+|   |   |   +---lc_pay
+|   |   |   +---lc_pay_backup
+|   |   |   +---lc_pay_recheck
+|   |   |   +---loan_problem
+|   |   |   +---main
+|   |   |   |   +---assets
+|   |   |   |   |   +---css
+|   |   |   |   |   |   +---apps
+|   |   |   |   |   |   +---authentication
+|   |   |   |   |   |   +---components
+|   |   |   |   |   |   |   +---cards
+|   |   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   |   \---timeline
+|   |   |   |   |   |   +---dashboard
+|   |   |   |   |   |   +---elements
+|   |   |   |   |   |   +---forms
+|   |   |   |   |   |   +---pages
+|   |   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   |   +---error
+|   |   |   |   |   |   |   +---faq
+|   |   |   |   |   |   |   \---privacy
+|   |   |   |   |   |   +---tables
+|   |   |   |   |   |   +---users
+|   |   |   |   |   |   \---widgets
+|   |   |   |   |   +---img
+|   |   |   |   |   \---js
+|   |   |   |   |       +---apps
+|   |   |   |   |       +---authentication
+|   |   |   |   |       +---clipboard
+|   |   |   |   |       +---components
+|   |   |   |   |       |   +---notification
+|   |   |   |   |       |   \---session-timeout
+|   |   |   |   |       +---dashboard
+|   |   |   |   |       +---elements
+|   |   |   |   |       +---forms
+|   |   |   |   |       |   \---bootstrap_validation
+|   |   |   |   |       +---ie11fix
+|   |   |   |   |       +---libs
+|   |   |   |   |       +---pages
+|   |   |   |   |       |   +---coming-soon
+|   |   |   |   |       |   \---faq
+|   |   |   |   |       +---users
+|   |   |   |   |       \---widgets
+|   |   |   |   +---bootstrap
+|   |   |   |   |   +---css
+|   |   |   |   |   \---js
+|   |   |   |   \---plugins
+|   |   |   |       +---animate
+|   |   |   |       +---apex
+|   |   |   |       +---autocomplete
+|   |   |   |       +---blockui
+|   |   |   |       +---bootstrap-maxlength
+|   |   |   |       +---bootstrap-range-Slider
+|   |   |   |       +---bootstrap-select
+|   |   |   |       +---bootstrap-touchspin
+|   |   |   |       +---countdown
+|   |   |   |       +---counter
+|   |   |   |       +---drag-and-drop
+|   |   |   |       |   \---dragula
+|   |   |   |       +---dropify
+|   |   |   |       |   \---fonts
+|   |   |   |       +---editors
+|   |   |   |       |   +---markdown
+|   |   |   |       |   \---quill
+|   |   |   |       +---file-upload
+|   |   |   |       +---flatpickr
+|   |   |   |       +---font-icons
+|   |   |   |       |   \---fontawesome
+|   |   |   |       |       +---css
+|   |   |   |       |       \---webfonts
+|   |   |   |       +---fullcalendar
+|   |   |   |       +---highlight
+|   |   |   |       |   \---styles
+|   |   |   |       +---input-mask
+|   |   |   |       +---jquery-step
+|   |   |   |       +---jquery-ui
+|   |   |   |       |   \---images
+|   |   |   |       +---jvector
+|   |   |   |       |   +---africa
+|   |   |   |       |   +---asia
+|   |   |   |       |   +---continents
+|   |   |   |       |   +---europe
+|   |   |   |       |   +---north_america
+|   |   |   |       |   +---oceania
+|   |   |   |       |   +---south-america
+|   |   |   |       |   \---worldmap_script
+|   |   |   |       +---lightbox
+|   |   |   |       |   \---default-skin
+|   |   |   |       +---loaders
+|   |   |   |       +---notification
+|   |   |   |       |   \---snackbar
+|   |   |   |       +---noUiSlider
+|   |   |   |       +---perfect-scrollbar
+|   |   |   |       +---pricing-table
+|   |   |   |       |   \---css
+|   |   |   |       +---select2
+|   |   |   |       +---sweetalerts
+|   |   |   |       +---table
+|   |   |   |       |   \---datatable
+|   |   |   |       |       \---button-ext
+|   |   |   |       +---tagInput
+|   |   |   |       \---treeview
+|   |   |   +---mrsp
+|   |   |   +---ob
+|   |   |   +---po
+|   |   |   +---po_bill
+|   |   |   +---po_recheck
+|   |   |   +---product
+|   |   |   +---report
+|   |   |   +---setup
+|   |   |   \---vendor
+|   |   +---support
+|   |   \---template
+|   +---lc_mod_rony
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---comparison_report
+|   |   |   +---excel_lib
+|   |   |   |   \---php-excel-reader
+|   |   |   +---foreign_currency
+|   |   |   +---HandCash
+|   |   |   +---item
+|   |   |   +---item_info
+|   |   |   +---lc
+|   |   |   +---lc_grn
+|   |   |   +---lc_grn_backup_with_bank_payment
+|   |   |   +---lc_pay
+|   |   |   +---lc_pay_backup
+|   |   |   +---lc_pay_recheck
+|   |   |   +---loan_problem
+|   |   |   +---main
+|   |   |   |   +---assets
+|   |   |   |   |   +---css
+|   |   |   |   |   |   +---apps
+|   |   |   |   |   |   +---authentication
+|   |   |   |   |   |   +---components
+|   |   |   |   |   |   |   +---cards
+|   |   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   |   \---timeline
+|   |   |   |   |   |   +---dashboard
+|   |   |   |   |   |   +---elements
+|   |   |   |   |   |   +---forms
+|   |   |   |   |   |   +---pages
+|   |   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   |   +---error
+|   |   |   |   |   |   |   +---faq
+|   |   |   |   |   |   |   \---privacy
+|   |   |   |   |   |   +---tables
+|   |   |   |   |   |   +---users
+|   |   |   |   |   |   \---widgets
+|   |   |   |   |   +---img
+|   |   |   |   |   \---js
+|   |   |   |   |       +---apps
+|   |   |   |   |       +---authentication
+|   |   |   |   |       +---clipboard
+|   |   |   |   |       +---components
+|   |   |   |   |       |   +---notification
+|   |   |   |   |       |   \---session-timeout
+|   |   |   |   |       +---dashboard
+|   |   |   |   |       +---elements
+|   |   |   |   |       +---forms
+|   |   |   |   |       |   \---bootstrap_validation
+|   |   |   |   |       +---ie11fix
+|   |   |   |   |       +---libs
+|   |   |   |   |       +---pages
+|   |   |   |   |       |   +---coming-soon
+|   |   |   |   |       |   \---faq
+|   |   |   |   |       +---users
+|   |   |   |   |       \---widgets
+|   |   |   |   +---bootstrap
+|   |   |   |   |   +---css
+|   |   |   |   |   \---js
+|   |   |   |   \---plugins
+|   |   |   |       +---animate
+|   |   |   |       +---apex
+|   |   |   |       +---autocomplete
+|   |   |   |       +---blockui
+|   |   |   |       +---bootstrap-maxlength
+|   |   |   |       +---bootstrap-range-Slider
+|   |   |   |       +---bootstrap-select
+|   |   |   |       +---bootstrap-touchspin
+|   |   |   |       +---countdown
+|   |   |   |       +---counter
+|   |   |   |       +---drag-and-drop
+|   |   |   |       |   \---dragula
+|   |   |   |       +---dropify
+|   |   |   |       |   \---fonts
+|   |   |   |       +---editors
+|   |   |   |       |   +---markdown
+|   |   |   |       |   \---quill
+|   |   |   |       +---file-upload
+|   |   |   |       +---flatpickr
+|   |   |   |       +---font-icons
+|   |   |   |       |   \---fontawesome
+|   |   |   |       |       +---css
+|   |   |   |       |       \---webfonts
+|   |   |   |       +---fullcalendar
+|   |   |   |       +---highlight
+|   |   |   |       |   \---styles
+|   |   |   |       +---input-mask
+|   |   |   |       +---jquery-step
+|   |   |   |       +---jquery-ui
+|   |   |   |       |   \---images
+|   |   |   |       +---jvector
+|   |   |   |       |   +---africa
+|   |   |   |       |   +---asia
+|   |   |   |       |   +---continents
+|   |   |   |       |   +---europe
+|   |   |   |       |   +---north_america
+|   |   |   |       |   +---oceania
+|   |   |   |       |   +---south-america
+|   |   |   |       |   \---worldmap_script
+|   |   |   |       +---lightbox
+|   |   |   |       |   \---default-skin
+|   |   |   |       +---loaders
+|   |   |   |       +---notification
+|   |   |   |       |   \---snackbar
+|   |   |   |       +---noUiSlider
+|   |   |   |       +---perfect-scrollbar
+|   |   |   |       +---pricing-table
+|   |   |   |       |   \---css
+|   |   |   |       +---select2
+|   |   |   |       +---sweetalerts
+|   |   |   |       +---table
+|   |   |   |       |   \---datatable
+|   |   |   |       |       \---button-ext
+|   |   |   |       +---tagInput
+|   |   |   |       \---treeview
+|   |   |   +---mrsp
+|   |   |   +---ob
+|   |   |   +---po
+|   |   |   +---po_bill
+|   |   |   +---po_recheck
+|   |   |   +---product
+|   |   |   +---report
+|   |   |   +---setup
+|   |   |   \---vendor
+|   |   +---support
+|   |   \---template
+|   +---licence_mod
+|   |   +---common
+|   |   +---css
+|   |   +---pages
+|   |   |   +---attachments
+|   |   |   +---license_documentation
+|   |   |   +---license_management
+|   |   |   +---main
+|   |   |   +---report
+|   |   |   \---setup
+|   |   \---template
+|   +---loan_mod
+|   |   +---common
+|   |   +---css
+|   |   +---pages
+|   |   |   +---advance
+|   |   |   +---asset
+|   |   |   +---asset_issue
+|   |   |   +---asset_rec
+|   |   |   +---dep
+|   |   |   +---fixed_asset
+|   |   |   +---item_info
+|   |   |   +---loan
+|   |   |   +---main
+|   |   |   +---po
+|   |   |   +---register
+|   |   |   \---report
+|   |   \---template
+|   +---login
+|   |   \---pages
+|   |       \---main
+|   +---logo
+|   |   \---bg_image
+|   +---MhafuzPanel
+|   |   +---assets
+|   |   |   +---css
+|   |   |   +---js
+|   |   |   +---support
+|   |   |   \---template
+|   |   +---common
+|   |   +---pages
+|   |   |   +---accounts
+|   |   |   +---admin
+|   |   |   +---chalan
+|   |   |   +---dealer
+|   |   |   +---dealer_setup
+|   |   |   +---depot
+|   |   |   +---home
+|   |   |   +---hrm
+|   |   |   +---ido
+|   |   |   +---inventory
+|   |   |   +---inventory_setup
+|   |   |   +---item
+|   |   |   +---item_info
+|   |   |   +---ledger
+|   |   |   +---main
+|   |   |   +---mis
+|   |   |   +---ob
+|   |   |   +---other_issue
+|   |   |   +---production
+|   |   |   +---product_manage_hold
+|   |   |   +---purchase
+|   |   |   +---report
+|   |   |   |   \---images
+|   |   |   +---reprocess
+|   |   |   +---setup
+|   |   |   +---sr
+|   |   |   +---transfer
+|   |   |   +---user_management
+|   |   |   +---user_management_old
+|   |   |   \---vendor_setup
+|   |   \---template
+|   +---mis_mod
+|   |   +---common
+|   |   +---css
+|   |   |   \---images
+|   |   +---pages
+|   |   |   +---accounts
+|   |   |   +---admin
+|   |   |   |   \---vendor_notice
+|   |   |   +---chalan
+|   |   |   +---common
+|   |   |   +---customer_notice
+|   |   |   +---dealer
+|   |   |   +---dealer_setup
+|   |   |   +---depot
+|   |   |   +---error
+|   |   |   +---home
+|   |   |   +---hrm
+|   |   |   +---ido
+|   |   |   +---inventory
+|   |   |   +---inventory_setup
+|   |   |   +---item
+|   |   |   +---item_info
+|   |   |   +---ledger
+|   |   |   +---main
+|   |   |   +---mis
+|   |   |   +---ob
+|   |   |   +---other_issue
+|   |   |   +---page_design
+|   |   |   +---page_type
+|   |   |   +---production
+|   |   |   +---product_manage_hold
+|   |   |   +---purchase
+|   |   |   +---purchase_return
+|   |   |   +---report
+|   |   |   |   \---images
+|   |   |   +---reprocess
+|   |   |   +---sales_return
+|   |   |   +---setup
+|   |   |   +---sr
+|   |   |   +---transfer
+|   |   |   +---user_management
+|   |   |   +---user_management_old
+|   |   |   +---vendor_notice
+|   |   |   \---vendor_setup
+|   |   \---template
+|   +---pos_mod
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---blend_sheet
+|   |   |   +---blend_sheet_old
+|   |   |   |   \---blend_sheet
+|   |   |   +---buyer
+|   |   |   +---chalan_report
+|   |   |   +---damage_report
+|   |   |   |   \---do
+|   |   |   +---depot_transfer
+|   |   |   +---depot_transfer_090123
+|   |   |   +---do
+|   |   |   |   +---bootstrap
+|   |   |   |   \---invoice
+|   |   |   |       \---bootstrap
+|   |   |   +---do_pos
+|   |   |   +---edit_wo
+|   |   |   +---factory
+|   |   |   +---fr
+|   |   |   +---fr_old
+|   |   |   +---ido
+|   |   |   +---inventory_journal
+|   |   |   +---item_info
+|   |   |   +---item_info_100123
+|   |   |   +---local_purchase
+|   |   |   +---main
+|   |   |   |   +---assets
+|   |   |   |   |   +---css
+|   |   |   |   |   |   +---apps
+|   |   |   |   |   |   +---authentication
+|   |   |   |   |   |   +---components
+|   |   |   |   |   |   |   +---cards
+|   |   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   |   \---timeline
+|   |   |   |   |   |   +---dashboard
+|   |   |   |   |   |   +---elements
+|   |   |   |   |   |   +---forms
+|   |   |   |   |   |   +---pages
+|   |   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   |   +---error
+|   |   |   |   |   |   |   +---faq
+|   |   |   |   |   |   |   \---privacy
+|   |   |   |   |   |   +---tables
+|   |   |   |   |   |   +---users
+|   |   |   |   |   |   \---widgets
+|   |   |   |   |   +---img
+|   |   |   |   |   \---js
+|   |   |   |   |       +---apps
+|   |   |   |   |       +---authentication
+|   |   |   |   |       +---clipboard
+|   |   |   |   |       +---components
+|   |   |   |   |       |   +---notification
+|   |   |   |   |       |   \---session-timeout
+|   |   |   |   |       +---dashboard
+|   |   |   |   |       +---elements
+|   |   |   |   |       +---forms
+|   |   |   |   |       |   \---bootstrap_validation
+|   |   |   |   |       +---ie11fix
+|   |   |   |   |       +---libs
+|   |   |   |   |       +---pages
+|   |   |   |   |       |   +---coming-soon
+|   |   |   |   |       |   \---faq
+|   |   |   |   |       +---users
+|   |   |   |   |       \---widgets
+|   |   |   |   \---bootstrap
+|   |   |   |       +---css
+|   |   |   |       \---js
+|   |   |   +---mr
+|   |   |   +---mr_old
+|   |   |   +---ob
+|   |   |   +---odo
+|   |   |   +---other_issue
+|   |   |   +---other_receive
+|   |   |   +---other_receive_20230922
+|   |   |   +---other_receive_black_tea
+|   |   |   +---other_sales
+|   |   |   |   \---pr
+|   |   |   +---pos
+|   |   |   |   +---css
+|   |   |   |   +---fonts
+|   |   |   |   +---functions
+|   |   |   |   \---js
+|   |   |   +---po_receiving
+|   |   |   |   \---chm
+|   |   |   +---po_wo
+|   |   |   |   \---chosen
+|   |   |   +---pr
+|   |   |   |   \---chm
+|   |   |   +---price_setup
+|   |   |   +---production
+|   |   |   +---production_issue
+|   |   |   +---production_issue_old
+|   |   |   +---production_receive
+|   |   |   +---product_manage
+|   |   |   +---pr_black_tea
+|   |   |   |   \---chm
+|   |   |   +---pr_black_tea_new
+|   |   |   |   \---chm
+|   |   |   +---pr_packing_mat
+|   |   |   |   \---chm
+|   |   |   +---purchase_return
+|   |   |   +---purchase_returned
+|   |   |   +---purchase_returns
+|   |   |   +---qc_inspection
+|   |   |   +---raw_material_manage
+|   |   |   +---raw_tea
+|   |   |   +---recipe
+|   |   |   +---report
+|   |   |   +---reprocessing
+|   |   |   +---reprocessings
+|   |   |   +---reprocessing_8112021
+|   |   |   +---salesReturn
+|   |   |   +---sales_return
+|   |   |   +---SCS
+|   |   |   +---service
+|   |   |   +---setup
+|   |   |   +---tea
+|   |   |   +---template
+|   |   |   +---wh_transfer
+|   |   |   +---wo
+|   |   |   +---workorder
+|   |   |   \---ws
+|   |   +---support
+|   |   \---template
+|   +---pos_mod_20230922
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---blend_sheet
+|   |   |   +---blend_sheet_old
+|   |   |   |   \---blend_sheet
+|   |   |   +---buyer
+|   |   |   +---chalan_report
+|   |   |   +---damage_report
+|   |   |   |   \---do
+|   |   |   +---depot_transfer
+|   |   |   +---depot_transfer_090123
+|   |   |   +---do
+|   |   |   |   +---bootstrap
+|   |   |   |   \---invoice
+|   |   |   |       \---bootstrap
+|   |   |   +---edit_wo
+|   |   |   +---factory
+|   |   |   +---fr
+|   |   |   +---fr_old
+|   |   |   +---ido
+|   |   |   +---inventory_journal
+|   |   |   +---item_info
+|   |   |   +---item_info_100123
+|   |   |   +---local_purchase
+|   |   |   +---main
+|   |   |   |   +---assets
+|   |   |   |   |   +---css
+|   |   |   |   |   |   +---apps
+|   |   |   |   |   |   +---authentication
+|   |   |   |   |   |   +---components
+|   |   |   |   |   |   |   +---cards
+|   |   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   |   \---timeline
+|   |   |   |   |   |   +---dashboard
+|   |   |   |   |   |   +---elements
+|   |   |   |   |   |   +---forms
+|   |   |   |   |   |   +---pages
+|   |   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   |   +---error
+|   |   |   |   |   |   |   +---faq
+|   |   |   |   |   |   |   \---privacy
+|   |   |   |   |   |   +---tables
+|   |   |   |   |   |   +---users
+|   |   |   |   |   |   \---widgets
+|   |   |   |   |   +---img
+|   |   |   |   |   \---js
+|   |   |   |   |       +---apps
+|   |   |   |   |       +---authentication
+|   |   |   |   |       +---clipboard
+|   |   |   |   |       +---components
+|   |   |   |   |       |   +---notification
+|   |   |   |   |       |   \---session-timeout
+|   |   |   |   |       +---dashboard
+|   |   |   |   |       +---elements
+|   |   |   |   |       +---forms
+|   |   |   |   |       |   \---bootstrap_validation
+|   |   |   |   |       +---ie11fix
+|   |   |   |   |       +---libs
+|   |   |   |   |       +---pages
+|   |   |   |   |       |   +---coming-soon
+|   |   |   |   |       |   \---faq
+|   |   |   |   |       +---users
+|   |   |   |   |       \---widgets
+|   |   |   |   \---bootstrap
+|   |   |   |       +---css
+|   |   |   |       \---js
+|   |   |   +---mr
+|   |   |   +---mr_old
+|   |   |   +---ob
+|   |   |   +---odo
+|   |   |   +---other_issue
+|   |   |   +---other_receive
+|   |   |   +---other_receive_black_tea
+|   |   |   +---other_sales
+|   |   |   |   \---pr
+|   |   |   +---pos
+|   |   |   |   +---css
+|   |   |   |   +---fonts
+|   |   |   |   +---functions
+|   |   |   |   \---js
+|   |   |   +---po_receiving
+|   |   |   |   \---chm
+|   |   |   +---po_wo
+|   |   |   |   \---chosen
+|   |   |   +---pr
+|   |   |   |   \---chm
+|   |   |   +---price_setup
+|   |   |   +---production
+|   |   |   +---production_issue
+|   |   |   +---production_issue_old
+|   |   |   +---production_receive
+|   |   |   +---product_manage
+|   |   |   +---pr_black_tea
+|   |   |   |   \---chm
+|   |   |   +---pr_black_tea_new
+|   |   |   |   \---chm
+|   |   |   +---pr_packing_mat
+|   |   |   |   \---chm
+|   |   |   +---purchase_return
+|   |   |   +---purchase_returned
+|   |   |   +---purchase_returns
+|   |   |   +---qc_inspection
+|   |   |   +---raw_material_manage
+|   |   |   +---raw_tea
+|   |   |   +---recipe
+|   |   |   +---report
+|   |   |   +---reprocessing
+|   |   |   +---reprocessings
+|   |   |   +---reprocessing_8112021
+|   |   |   +---salesReturn
+|   |   |   +---sales_return
+|   |   |   +---SCS
+|   |   |   +---setup
+|   |   |   +---tea
+|   |   |   +---template
+|   |   |   +---wh_transfer
+|   |   |   +---wo
+|   |   |   +---workorder
+|   |   |   \---ws
+|   |   +---support
+|   |   \---template
+|   +---pos_mod_dev
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---blend_sheet
+|   |   |   +---blend_sheet_old
+|   |   |   |   \---blend_sheet
+|   |   |   +---buyer
+|   |   |   +---chalan_report
+|   |   |   +---damage_report
+|   |   |   |   \---do
+|   |   |   +---depot_transfer
+|   |   |   +---depot_transfer_090123
+|   |   |   +---do
+|   |   |   |   +---bootstrap
+|   |   |   |   \---invoice
+|   |   |   |       \---bootstrap
+|   |   |   +---do_pos
+|   |   |   +---edit_wo
+|   |   |   +---factory
+|   |   |   +---fr
+|   |   |   +---fr_old
+|   |   |   +---ido
+|   |   |   +---inventory_journal
+|   |   |   +---item_info
+|   |   |   +---item_info_100123
+|   |   |   +---local_purchase
+|   |   |   +---main
+|   |   |   |   +---assets
+|   |   |   |   |   +---css
+|   |   |   |   |   |   +---apps
+|   |   |   |   |   |   +---authentication
+|   |   |   |   |   |   +---components
+|   |   |   |   |   |   |   +---cards
+|   |   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   |   \---timeline
+|   |   |   |   |   |   +---dashboard
+|   |   |   |   |   |   +---elements
+|   |   |   |   |   |   +---forms
+|   |   |   |   |   |   +---pages
+|   |   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   |   +---error
+|   |   |   |   |   |   |   +---faq
+|   |   |   |   |   |   |   \---privacy
+|   |   |   |   |   |   +---tables
+|   |   |   |   |   |   +---users
+|   |   |   |   |   |   \---widgets
+|   |   |   |   |   +---img
+|   |   |   |   |   \---js
+|   |   |   |   |       +---apps
+|   |   |   |   |       +---authentication
+|   |   |   |   |       +---clipboard
+|   |   |   |   |       +---components
+|   |   |   |   |       |   +---notification
+|   |   |   |   |       |   \---session-timeout
+|   |   |   |   |       +---dashboard
+|   |   |   |   |       +---elements
+|   |   |   |   |       +---forms
+|   |   |   |   |       |   \---bootstrap_validation
+|   |   |   |   |       +---ie11fix
+|   |   |   |   |       +---libs
+|   |   |   |   |       +---pages
+|   |   |   |   |       |   +---coming-soon
+|   |   |   |   |       |   \---faq
+|   |   |   |   |       +---users
+|   |   |   |   |       \---widgets
+|   |   |   |   \---bootstrap
+|   |   |   |       +---css
+|   |   |   |       \---js
+|   |   |   +---mr
+|   |   |   +---mr_old
+|   |   |   +---ob
+|   |   |   +---odo
+|   |   |   +---other_issue
+|   |   |   +---other_receive
+|   |   |   +---other_receive_20230922
+|   |   |   +---other_receive_black_tea
+|   |   |   +---other_sales
+|   |   |   |   \---pr
+|   |   |   +---pos
+|   |   |   |   +---css
+|   |   |   |   +---fonts
+|   |   |   |   +---functions
+|   |   |   |   \---js
+|   |   |   +---po_receiving
+|   |   |   |   \---chm
+|   |   |   +---po_wo
+|   |   |   |   \---chosen
+|   |   |   +---pr
+|   |   |   |   \---chm
+|   |   |   +---price_setup
+|   |   |   +---production
+|   |   |   +---production_issue
+|   |   |   +---production_issue_old
+|   |   |   +---production_receive
+|   |   |   +---product_manage
+|   |   |   +---pr_black_tea
+|   |   |   |   \---chm
+|   |   |   +---pr_black_tea_new
+|   |   |   |   \---chm
+|   |   |   +---pr_packing_mat
+|   |   |   |   \---chm
+|   |   |   +---purchase_return
+|   |   |   +---purchase_returned
+|   |   |   +---purchase_returns
+|   |   |   +---qc_inspection
+|   |   |   +---raw_material_manage
+|   |   |   +---raw_tea
+|   |   |   +---recipe
+|   |   |   +---report
+|   |   |   +---reprocessing
+|   |   |   +---reprocessings
+|   |   |   +---reprocessing_8112021
+|   |   |   +---salesReturn
+|   |   |   +---sales_return
+|   |   |   +---SCS
+|   |   |   +---service
+|   |   |   +---setup
+|   |   |   +---tea
+|   |   |   +---template
+|   |   |   +---wh_transfer
+|   |   |   +---wo
+|   |   |   +---workorder
+|   |   |   \---ws
+|   |   +---support
+|   |   \---template
+|   +---production_mod
+|   |   +---classes
+|   |   |   \---common
+|   |   +---config
+|   |   +---css
+|   |   +---greybox
+|   |   +---images
+|   |   +---js
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---BATCH
+|   |   |   +---BATCH_FG
+|   |   |   +---BOM
+|   |   |   +---do
+|   |   |   |   \---bootstrap
+|   |   |   +---fg_transfer
+|   |   |   +---local_req
+|   |   |   |   +---production_issue
+|   |   |   |   +---production_receive
+|   |   |   |   \---sr
+|   |   |   +---main
+|   |   |   +---mr
+|   |   |   +---mrr
+|   |   |   +---mr_req
+|   |   |   +---po
+|   |   |   +---production_issue
+|   |   |   +---production_line
+|   |   |   +---production_receive
+|   |   |   +---production_return
+|   |   |   +---pr_req
+|   |   |   |   +---production_issue
+|   |   |   |   +---production_receive
+|   |   |   |   \---sr
+|   |   |   +---PURCHASE
+|   |   |   +---QUOTATION
+|   |   |   +---recipe
+|   |   |   +---report
+|   |   |   +---REQUISITION
+|   |   |   +---RFQ
+|   |   |   +---rm - Copy
+|   |   |   +---setup
+|   |   |   +---store_recieve
+|   |   |   +---wip
+|   |   |   \---ws
+|   |   +---pic
+|   |   +---support
+|   |   \---template
+|   +---purchase_mod
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---main
+|   |   |   +---mr
+|   |   |   +---po
+|   |   |   +---pof
+|   |   |   +---powo
+|   |   |   |   \---vendor_statement
+|   |   |   +---po_golden
+|   |   |   +---PURCHASE
+|   |   |   +---purchase_return
+|   |   |   +---QUOTATION
+|   |   |   +---report
+|   |   |   +---REQUISITION
+|   |   |   +---return
+|   |   |   +---return22
+|   |   |   +---RFQ
+|   |   |   +---setup
+|   |   |   +---vendor
+|   |   |   +---vendor_backup
+|   |   |   +---vendor_report
+|   |   |   +---vendor_statement
+|   |   |   +---vendor_statement_golden
+|   |   |   \---workorder
+|   |   +---pic
+|   |   |   +---nid
+|   |   |   +---passport
+|   |   |   +---staff
+|   |   |   \---tin
+|   |   +---support
+|   |   \---template
+|   +---sales_mod
+|   |   +---common
+|   |   +---css
+|   |   |   \---images
+|   |   +---GBox
+|   |   +---pages
+|   |   |   +---admin
+|   |   |   +---agent
+|   |   |   +---area_setup
+|   |   |   +---buyer
+|   |   |   +---cash_collection
+|   |   |   +---cdo
+|   |   |   +---chalan_vat
+|   |   |   +---challan_list
+|   |   |   +---comparison_report
+|   |   |   +---corporate_sales
+|   |   |   +---customer_statement
+|   |   |   +---customer_statement_golden
+|   |   |   +---damage_report
+|   |   |   +---ddo
+|   |   |   +---dealer
+|   |   |   +---dealer_hold
+|   |   |   +---dealer_report
+|   |   |   +---direct_sales
+|   |   |   +---do
+|   |   |   |   +---bootstrap
+|   |   |   |   \---invoice
+|   |   |   |       \---bootstrap
+|   |   |   +---double_jv
+|   |   |   +---edit_wo
+|   |   |   +---factory
+|   |   |   +---fr
+|   |   |   +---gift_offer
+|   |   |   +---ido
+|   |   |   +---idos
+|   |   |   +---ims
+|   |   |   +---main
+|   |   |   |   +---assets
+|   |   |   |   |   +---css
+|   |   |   |   |   |   +---apps
+|   |   |   |   |   |   +---authentication
+|   |   |   |   |   |   +---components
+|   |   |   |   |   |   |   +---cards
+|   |   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   |   \---timeline
+|   |   |   |   |   |   +---dashboard
+|   |   |   |   |   |   +---elements
+|   |   |   |   |   |   +---forms
+|   |   |   |   |   |   +---pages
+|   |   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   |   +---error
+|   |   |   |   |   |   |   +---faq
+|   |   |   |   |   |   |   \---privacy
+|   |   |   |   |   |   +---tables
+|   |   |   |   |   |   +---users
+|   |   |   |   |   |   \---widgets
+|   |   |   |   |   +---img
+|   |   |   |   |   \---js
+|   |   |   |   |       +---apps
+|   |   |   |   |       +---authentication
+|   |   |   |   |       +---clipboard
+|   |   |   |   |       +---components
+|   |   |   |   |       |   +---notification
+|   |   |   |   |       |   \---session-timeout
+|   |   |   |   |       +---dashboard
+|   |   |   |   |       +---elements
+|   |   |   |   |       +---forms
+|   |   |   |   |       |   \---bootstrap_validation
+|   |   |   |   |       +---ie11fix
+|   |   |   |   |       +---libs
+|   |   |   |   |       +---pages
+|   |   |   |   |       |   +---coming-soon
+|   |   |   |   |       |   \---faq
+|   |   |   |   |       +---users
+|   |   |   |   |       \---widgets
+|   |   |   |   +---bootstrap
+|   |   |   |   |   +---css
+|   |   |   |   |   \---js
+|   |   |   |   \---plugins
+|   |   |   |       +---animate
+|   |   |   |       +---apex
+|   |   |   |       +---autocomplete
+|   |   |   |       +---blockui
+|   |   |   |       +---bootstrap-maxlength
+|   |   |   |       +---bootstrap-range-Slider
+|   |   |   |       +---bootstrap-select
+|   |   |   |       +---bootstrap-touchspin
+|   |   |   |       +---countdown
+|   |   |   |       +---counter
+|   |   |   |       +---drag-and-drop
+|   |   |   |       |   \---dragula
+|   |   |   |       +---dropify
+|   |   |   |       |   \---fonts
+|   |   |   |       +---editors
+|   |   |   |       |   +---markdown
+|   |   |   |       |   \---quill
+|   |   |   |       +---file-upload
+|   |   |   |       +---flatpickr
+|   |   |   |       +---font-icons
+|   |   |   |       |   \---fontawesome
+|   |   |   |       |       +---css
+|   |   |   |       |       \---webfonts
+|   |   |   |       +---fullcalendar
+|   |   |   |       +---highlight
+|   |   |   |       |   \---styles
+|   |   |   |       +---input-mask
+|   |   |   |       +---jquery-step
+|   |   |   |       +---jquery-ui
+|   |   |   |       |   \---images
+|   |   |   |       +---jvector
+|   |   |   |       |   +---africa
+|   |   |   |       |   +---asia
+|   |   |   |       |   +---continents
+|   |   |   |       |   +---europe
+|   |   |   |       |   +---north_america
+|   |   |   |       |   +---oceania
+|   |   |   |       |   +---south-america
+|   |   |   |       |   \---worldmap_script
+|   |   |   |       +---lightbox
+|   |   |   |       |   \---default-skin
+|   |   |   |       +---loaders
+|   |   |   |       +---notification
+|   |   |   |       |   \---snackbar
+|   |   |   |       +---noUiSlider
+|   |   |   |       +---perfect-scrollbar
+|   |   |   |       +---pricing-table
+|   |   |   |       |   \---css
+|   |   |   |       +---select2
+|   |   |   |       +---sweetalerts
+|   |   |   |       +---table
+|   |   |   |       |   \---datatable
+|   |   |   |       |       \---button-ext
+|   |   |   |       +---tagInput
+|   |   |   |       \---treeview
+|   |   |   +---modern_trade_sales
+|   |   |   +---other_issue
+|   |   |   +---other_issued
+|   |   |   +---other_issues
+|   |   |   +---po
+|   |   |   +---pos
+|   |   |   |   +---css
+|   |   |   |   +---fonts
+|   |   |   |   +---functions
+|   |   |   |   \---js
+|   |   |   +---price_setup
+|   |   |   +---product
+|   |   |   +---product_manage
+|   |   |   +---product_new
+|   |   |   +---quotation
+|   |   |   |   +---mrsp
+|   |   |   |   |   \---TCPDF
+|   |   |   |   |       +---config
+|   |   |   |   |       +---examples
+|   |   |   |   |       |   +---barcodes
+|   |   |   |   |       |   +---config
+|   |   |   |   |       |   +---data
+|   |   |   |   |       |   |   \---cert
+|   |   |   |   |       |   +---images
+|   |   |   |   |       |   \---lang
+|   |   |   |   |       +---fonts
+|   |   |   |   |       |   +---ae_fonts_2.0
+|   |   |   |   |       |   +---dejavu-fonts-ttf-2.33
+|   |   |   |   |       |   +---dejavu-fonts-ttf-2.34
+|   |   |   |   |       |   +---freefont-20100919
+|   |   |   |   |       |   \---freefont-20120503
+|   |   |   |   |       +---include
+|   |   |   |   |       |   \---barcodes
+|   |   |   |   |       \---tools
+|   |   |   |   \---TCPDF
+|   |   |   |       +---config
+|   |   |   |       +---examples
+|   |   |   |       |   +---barcodes
+|   |   |   |       |   +---config
+|   |   |   |       |   +---data
+|   |   |   |       |   |   \---cert
+|   |   |   |       |   +---images
+|   |   |   |       |   \---lang
+|   |   |   |       +---fonts
+|   |   |   |       |   +---ae_fonts_2.0
+|   |   |   |       |   +---dejavu-fonts-ttf-2.33
+|   |   |   |       |   +---dejavu-fonts-ttf-2.34
+|   |   |   |       |   +---freefont-20100919
+|   |   |   |       |   \---freefont-20120503
+|   |   |   |       +---include
+|   |   |   |       |   \---barcodes
+|   |   |   |       \---tools
+|   |   |   +---raw_material_manage
+|   |   |   +---report
+|   |   |   +---report_backup
+|   |   |   +---salesReturn
+|   |   |   +---sales_report
+|   |   |   +---sales_return
+|   |   |   +---setup
+|   |   |   +---so_manage
+|   |   |   +---ss
+|   |   |   +---super_shop_sales
+|   |   |   +---target
+|   |   |   +---wh_transfer
+|   |   |   +---wo
+|   |   |   +---workorder
+|   |   |   +---wo_bckp_19_02_22
+|   |   |   +---wo_golden
+|   |   |   +---wo_re
+|   |   |   \---wo_sen
+|   |   +---support
+|   |   \---template
+|   +---task_mod
+|   |   +---common
+|   |   +---pages
+|   |   |   +---assign_contact_person
+|   |   |   +---assign_lead_person
+|   |   |   +---campaign_management
+|   |   |   +---communication
+|   |   |   +---dealer
+|   |   |   +---employee_list
+|   |   |   +---home
+|   |   |   +---include
+|   |   |   |   \---Style
+|   |   |   +---info_maker
+|   |   |   +---lead
+|   |   |   |   \---imgs
+|   |   |   |       \---company_logo
+|   |   |   +---lead_management
+|   |   |   +---main
+|   |   |   +---org
+|   |   |   |   \---imgs
+|   |   |   |       \---company_logo
+|   |   |   +---report
+|   |   |   +---roll
+|   |   |   +---service
+|   |   |   +---setup
+|   |   |   +---task_management
+|   |   |   |   \---imgs
+|   |   |   |       \---task_attachment
+|   |   |   \---task_report
+|   |   \---template
+|   +---transport_mod
+|   |   +---common
+|   |   +---files
+|   |   |   +---expense
+|   |   |   +---fuel
+|   |   |   +---signature
+|   |   |   +---user
+|   |   |   +---vehicle_log
+|   |   |   \---vendor
+|   |   +---pages
+|   |   |   +---main
+|   |   |   |   +---assets
+|   |   |   |   |   +---css
+|   |   |   |   |   |   +---apps
+|   |   |   |   |   |   +---authentication
+|   |   |   |   |   |   +---components
+|   |   |   |   |   |   |   +---cards
+|   |   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   |   \---timeline
+|   |   |   |   |   |   +---dashboard
+|   |   |   |   |   |   +---elements
+|   |   |   |   |   |   +---forms
+|   |   |   |   |   |   +---pages
+|   |   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   |   +---faq
+|   |   |   |   |   |   |   \---privacy
+|   |   |   |   |   |   +---tables
+|   |   |   |   |   |   +---users
+|   |   |   |   |   |   \---widgets
+|   |   |   |   |   +---img
+|   |   |   |   |   \---js
+|   |   |   |   |       +---apps
+|   |   |   |   |       +---authentication
+|   |   |   |   |       +---components
+|   |   |   |   |       |   +---notification
+|   |   |   |   |       |   \---session-timeout
+|   |   |   |   |       +---dashboard
+|   |   |   |   |       +---elements
+|   |   |   |   |       +---forms
+|   |   |   |   |       |   \---bootstrap_validation
+|   |   |   |   |       +---ie11fix
+|   |   |   |   |       +---pages
+|   |   |   |   |       |   +---coming-soon
+|   |   |   |   |       |   \---faq
+|   |   |   |   |       +---users
+|   |   |   |   |       \---widgets
+|   |   |   |   +---bootstrap
+|   |   |   |   |   +---css
+|   |   |   |   |   \---js
+|   |   |   |   \---plugins
+|   |   |   |       +---animate
+|   |   |   |       +---apex
+|   |   |   |       +---autocomplete
+|   |   |   |       +---bootstrap-maxlength
+|   |   |   |       +---bootstrap-range-Slider
+|   |   |   |       +---bootstrap-select
+|   |   |   |       +---bootstrap-touchspin
+|   |   |   |       +---counter
+|   |   |   |       +---drag-and-drop
+|   |   |   |       |   \---dragula
+|   |   |   |       +---dropify
+|   |   |   |       |   \---fonts
+|   |   |   |       +---editors
+|   |   |   |       |   +---markdown
+|   |   |   |       |   \---quill
+|   |   |   |       +---file-upload
+|   |   |   |       +---flatpickr
+|   |   |   |       +---font-icons
+|   |   |   |       |   \---fontawesome
+|   |   |   |       |       +---css
+|   |   |   |       |       \---webfonts
+|   |   |   |       +---fullcalendar
+|   |   |   |       +---highlight
+|   |   |   |       |   \---styles
+|   |   |   |       +---input-mask
+|   |   |   |       +---jquery-step
+|   |   |   |       +---jquery-ui
+|   |   |   |       |   \---images
+|   |   |   |       +---jvector
+|   |   |   |       |   +---africa
+|   |   |   |       |   +---asia
+|   |   |   |       |   +---continents
+|   |   |   |       |   +---europe
+|   |   |   |       |   +---north_america
+|   |   |   |       |   +---oceania
+|   |   |   |       |   +---south-america
+|   |   |   |       |   \---worldmap_script
+|   |   |   |       +---lightbox
+|   |   |   |       |   \---default-skin
+|   |   |   |       +---loaders
+|   |   |   |       +---notification
+|   |   |   |       |   \---snackbar
+|   |   |   |       +---noUiSlider
+|   |   |   |       +---perfect-scrollbar
+|   |   |   |       +---pricing-table
+|   |   |   |       |   \---css
+|   |   |   |       +---select2
+|   |   |   |       +---table
+|   |   |   |       |   \---datatable
+|   |   |   |       |       \---button-ext
+|   |   |   |       +---tagInput
+|   |   |   |       \---treeview
+|   |   |   \---setup
+|   |   +---support
+|   |   \---template
+|   +---UserApps
+|   |   +---assets
+|   |   |   +---img
+|   |   |   +---js
+|   |   |   +---scss
+|   |   |   \---vendor
+|   |   |       +---bootstrap-5
+|   |   |       |   +---js
+|   |   |       |   \---scss
+|   |   |       |       +---forms
+|   |   |       |       +---helpers
+|   |   |       |       +---mixins
+|   |   |       |       +---utilities
+|   |   |       |       \---vendor
+|   |   |       +---chart-js-3.3.1
+|   |   |       |   \---chunks
+|   |   |       +---daterangepicker
+|   |   |       +---nouislider
+|   |   |       +---progressbar-js
+|   |   |       +---sparklines
+|   |   |       \---swiperjs-6.6.2
+|   |   +---config
+|   |   +---files
+|   |   |   \---att
+|   |   +---getdata
+|   |   \---inc
+|   +---user_mod
+|   |   +---common
+|   |   +---css
+|   |   +---pages
+|   |   |   +---attendence
+|   |   |   +---att_1111
+|   |   |   +---basic
+|   |   |   +---bill
+|   |   |   +---communication
+|   |   |   +---daily_task
+|   |   |   +---home
+|   |   |   +---inventory
+|   |   |   +---kpi
+|   |   |   +---leave
+|   |   |   +---main
+|   |   |   +---od
+|   |   |   |   +---sweetalert
+|   |   |   |   \---sweetalerts
+|   |   |   +---od_report
+|   |   |   +---pa
+|   |   |   +---payroll
+|   |   |   +---profile
+|   |   |   +---report
+|   |   |   +---setup
+|   |   |   +---Task_list
+|   |   |   |   \---summer
+|   |   |   |       +---font
+|   |   |   |       +---lang
+|   |   |   |       \---plugin
+|   |   |   |           +---databasic
+|   |   |   |           +---hello
+|   |   |   |           \---specialchars
+|   |   |   +---Task_list_09-05-23
+|   |   |   |   \---summer
+|   |   |   |       +---font
+|   |   |   |       +---lang
+|   |   |   |       \---plugin
+|   |   |   |           +---databasic
+|   |   |   |           +---hello
+|   |   |   |           \---specialchars
+|   |   |   +---Task_list_old_20230506
+|   |   |   |   \---summer
+|   |   |   |       +---font
+|   |   |   |       +---lang
+|   |   |   |       \---plugin
+|   |   |   |           +---databasic
+|   |   |   |           +---hello
+|   |   |   |           \---specialchars
+|   |   |   +---transportation
+|   |   |   \---user
+|   |   \---template
+|   +---user_pic
+|   +---vendor_mod
+|   |   +---pages
+|   |   |   +---main
+|   |   |   +---po
+|   |   |   +---quotation
+|   |   |   +---req_list
+|   |   |   +---vendor
+|   |   |   \---vendor_statement
+|   |   +---pic
+|   |   |   +---nid
+|   |   |   +---passport
+|   |   |   +---staff
+|   |   |   \---tin
+|   |   +---support
+|   |   +---template
+|   |   \---vendor_statement
+|   \---warehouse_mod
+|       +---pages
+|       |   +---admin
+|       |   +---blend_sheet
+|       |   +---blend_sheet_old
+|       |   |   \---blend_sheet
+|       |   +---buyer
+|       |   +---cash_purchase_golden
+|       |   +---cash_sales_golden
+|       |   |   \---pr
+|       |   +---chalan_report
+|       |   +---challan_list
+|       |   +---challan_list_golden
+|       |   +---damage_report
+|       |   |   \---do
+|       |   +---dealer
+|       |   +---depot_transfer
+|       |   +---direct_purchase
+|       |   +---direct_purchase_nal
+|       |   +---direct_sales
+|       |   +---direct_sales_old
+|       |   +---do
+|       |   |   +---bootstrap
+|       |   |   \---invoice
+|       |   |       \---bootstrap
+|       |   +---do_purchase
+|       |   +---do_transfer
+|       |   +---edit_wo
+|       |   +---factory
+|       |   +---fr
+|       |   +---fr_old
+|       |   +---gb_production
+|       |   +---ido
+|       |   +---inventory_journal
+|       |   +---item_info
+|       |   +---local_purchase
+|       |   +---main
+|       |   |   +---assets
+|       |   |   |   +---css
+|       |   |   |   |   +---apps
+|       |   |   |   |   +---authentication
+|       |   |   |   |   +---components
+|       |   |   |   |   |   +---cards
+|       |   |   |   |   |   +---tabs-accordian
+|       |   |   |   |   |   \---timeline
+|       |   |   |   |   +---dashboard
+|       |   |   |   |   +---elements
+|       |   |   |   |   +---forms
+|       |   |   |   |   +---pages
+|       |   |   |   |   |   +---coming-soon
+|       |   |   |   |   |   +---error
+|       |   |   |   |   |   +---faq
+|       |   |   |   |   |   \---privacy
+|       |   |   |   |   +---tables
+|       |   |   |   |   +---users
+|       |   |   |   |   \---widgets
+|       |   |   |   +---img
+|       |   |   |   \---js
+|       |   |   |       +---apps
+|       |   |   |       +---authentication
+|       |   |   |       +---clipboard
+|       |   |   |       +---components
+|       |   |   |       |   +---notification
+|       |   |   |       |   \---session-timeout
+|       |   |   |       +---dashboard
+|       |   |   |       +---elements
+|       |   |   |       +---forms
+|       |   |   |       |   \---bootstrap_validation
+|       |   |   |       +---ie11fix
+|       |   |   |       +---libs
+|       |   |   |       +---pages
+|       |   |   |       |   +---coming-soon
+|       |   |   |       |   \---faq
+|       |   |   |       +---users
+|       |   |   |       \---widgets
+|       |   |   \---bootstrap
+|       |   |       +---css
+|       |   |       \---js
+|       |   +---mr
+|       |   +---mr_old
+|       |   +---ob
+|       |   +---odo
+|       |   +---Official
+|       |   |   +---Aamra
+|       |   |   |   \---Proposal
+|       |   |   \---Case Study
+|       |   +---other_issue
+|       |   +---other_receive
+|       |   +---other_receive_black_tea
+|       |   +---other_receive_golden
+|       |   +---other_sales
+|       |   |   \---pr
+|       |   +---pos
+|       |   |   +---css
+|       |   |   +---fonts
+|       |   |   +---functions
+|       |   |   \---js
+|       |   +---po_receiving
+|       |   |   \---chm
+|       |   +---po_receiving_golden
+|       |   |   \---chm
+|       |   +---po_return
+|       |   +---po_wo
+|       |   |   \---chosen
+|       |   +---pr
+|       |   |   \---chm
+|       |   +---price_setup
+|       |   +---production
+|       |   +---production_golden
+|       |   +---production_issue
+|       |   +---production_issue_old
+|       |   +---production_receive
+|       |   +---production_return
+|       |   +---product_manage
+|       |   +---pr_black_tea
+|       |   |   \---chm
+|       |   +---pr_black_tea_new
+|       |   |   \---chm
+|       |   +---pr_packing_mat
+|       |   |   \---chm
+|       |   +---purchase_return
+|       |   +---purchase_returned
+|       |   +---purchase_returns
+|       |   +---qc_inspection
+|       |   +---raw_material_manage
+|       |   +---raw_tea
+|       |   +---recipe
+|       |   +---report
+|       |   +---reprocessing
+|       |   +---reprocessings
+|       |   +---reprocessing_070123
+|       |   +---reprocessing_8112021
+|       |   +---reprocessing_tor
+|       |   +---salesReturn
+|       |   +---sales_return
+|       |   +---sales_return_invoice
+|       |   +---SCS
+|       |   +---setup
+|       |   +---tea
+|       |   +---template
+|       |   +---vendor
+|       |   +---wh_transfer
+|       |   +---wo
+|       |   +---workorder
+|       |   +---wo_golden
+|       |   \---ws
+|       +---support
+|       \---template
++---production_mod
+|   +---classes
+|   |   \---common
+|   +---config
+|   +---css
+|   +---greybox
+|   +---images
+|   +---js
+|   +---pages
+|   |   +---admin
+|   |   +---BATCH
+|   |   +---BATCH_FG
+|   |   +---BOM
+|   |   +---do
+|   |   |   \---bootstrap
+|   |   +---fg_transfer
+|   |   +---local_req
+|   |   |   +---production_issue
+|   |   |   +---production_receive
+|   |   |   \---sr
+|   |   +---main
+|   |   +---mr
+|   |   +---mrr
+|   |   +---mr_req
+|   |   +---po
+|   |   +---production_issue
+|   |   +---production_line
+|   |   +---production_receive
+|   |   +---production_return
+|   |   +---pr_req
+|   |   |   +---production_issue
+|   |   |   +---production_receive
+|   |   |   \---sr
+|   |   +---PURCHASE
+|   |   +---QUOTATION
+|   |   +---recipe
+|   |   +---report
+|   |   +---REQUISITION
+|   |   +---RFQ
+|   |   +---rm - Copy
+|   |   +---setup
+|   |   +---store_recieve
+|   |   +---wip
+|   |   \---ws
+|   +---pic
+|   +---support
+|   \---template
++---public_html
+|   \---pages
+|       +---customer_notice
+|       +---error
+|       \---vendor_notice
++---purchase_mod
+|   +---pages
+|   |   +---admin
+|   |   +---main
+|   |   +---mr
+|   |   +---po
+|   |   +---po3
+|   |   +---pof
+|   |   +---powo
+|   |   |   \---vendor_statement
+|   |   +---po_golden
+|   |   +---PURCHASE
+|   |   +---purchase_return
+|   |   +---QUOTATION
+|   |   +---report
+|   |   +---REQUISITION
+|   |   +---return
+|   |   +---return22
+|   |   +---RFQ
+|   |   +---setup
+|   |   +---vendor
+|   |   +---vendor_backup
+|   |   +---vendor_report
+|   |   +---vendor_statement
+|   |   +---vendor_statement_golden
+|   |   \---workorder
+|   +---pic
+|   |   +---nid
+|   |   +---passport
+|   |   +---staff
+|   |   \---tin
+|   +---support
+|   \---template
++---sales_mod
+|   +---common
+|   +---css
+|   |   \---images
+|   +---GBox
+|   +---pages
+|   |   +---admin
+|   |   +---agent
+|   |   +---area_setup
+|   |   +---buyer
+|   |   +---cash_collection
+|   |   +---cdo
+|   |   +---chalan_vat
+|   |   +---challan_list
+|   |   +---comparison_report
+|   |   +---corporate_sales
+|   |   +---customer_statement
+|   |   +---customer_statement_golden
+|   |   +---damage_report
+|   |   +---ddo
+|   |   +---dealer
+|   |   +---dealer_hold
+|   |   +---dealer_report
+|   |   +---direct_sales
+|   |   +---do
+|   |   |   +---bootstrap
+|   |   |   \---invoice
+|   |   |       \---bootstrap
+|   |   +---double_jv
+|   |   +---edit_wo
+|   |   +---factory
+|   |   +---fr
+|   |   +---gift_offer
+|   |   +---ido
+|   |   +---idos
+|   |   +---ims
+|   |   +---main
+|   |   |   +---assets
+|   |   |   |   +---css
+|   |   |   |   |   +---apps
+|   |   |   |   |   +---authentication
+|   |   |   |   |   +---components
+|   |   |   |   |   |   +---cards
+|   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   \---timeline
+|   |   |   |   |   +---dashboard
+|   |   |   |   |   +---elements
+|   |   |   |   |   +---forms
+|   |   |   |   |   +---pages
+|   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   +---error
+|   |   |   |   |   |   +---faq
+|   |   |   |   |   |   \---privacy
+|   |   |   |   |   +---tables
+|   |   |   |   |   +---users
+|   |   |   |   |   \---widgets
+|   |   |   |   +---img
+|   |   |   |   \---js
+|   |   |   |       +---apps
+|   |   |   |       +---authentication
+|   |   |   |       +---clipboard
+|   |   |   |       +---components
+|   |   |   |       |   +---notification
+|   |   |   |       |   \---session-timeout
+|   |   |   |       +---dashboard
+|   |   |   |       +---elements
+|   |   |   |       +---forms
+|   |   |   |       |   \---bootstrap_validation
+|   |   |   |       +---ie11fix
+|   |   |   |       +---libs
+|   |   |   |       +---pages
+|   |   |   |       |   +---coming-soon
+|   |   |   |       |   \---faq
+|   |   |   |       +---users
+|   |   |   |       \---widgets
+|   |   |   +---bootstrap
+|   |   |   |   +---css
+|   |   |   |   \---js
+|   |   |   \---plugins
+|   |   |       +---animate
+|   |   |       +---apex
+|   |   |       +---autocomplete
+|   |   |       +---blockui
+|   |   |       +---bootstrap-maxlength
+|   |   |       +---bootstrap-range-Slider
+|   |   |       +---bootstrap-select
+|   |   |       +---bootstrap-touchspin
+|   |   |       +---countdown
+|   |   |       +---counter
+|   |   |       +---drag-and-drop
+|   |   |       |   \---dragula
+|   |   |       +---dropify
+|   |   |       |   \---fonts
+|   |   |       +---editors
+|   |   |       |   +---markdown
+|   |   |       |   \---quill
+|   |   |       +---file-upload
+|   |   |       +---flatpickr
+|   |   |       +---font-icons
+|   |   |       |   \---fontawesome
+|   |   |       |       +---css
+|   |   |       |       \---webfonts
+|   |   |       +---fullcalendar
+|   |   |       +---highlight
+|   |   |       |   \---styles
+|   |   |       +---input-mask
+|   |   |       +---jquery-step
+|   |   |       +---jquery-ui
+|   |   |       |   \---images
+|   |   |       +---jvector
+|   |   |       |   +---africa
+|   |   |       |   +---asia
+|   |   |       |   +---continents
+|   |   |       |   +---europe
+|   |   |       |   +---north_america
+|   |   |       |   +---oceania
+|   |   |       |   +---south-america
+|   |   |       |   \---worldmap_script
+|   |   |       +---lightbox
+|   |   |       |   \---default-skin
+|   |   |       +---loaders
+|   |   |       +---notification
+|   |   |       |   \---snackbar
+|   |   |       +---noUiSlider
+|   |   |       +---perfect-scrollbar
+|   |   |       +---pricing-table
+|   |   |       |   \---css
+|   |   |       +---select2
+|   |   |       +---sweetalerts
+|   |   |       +---table
+|   |   |       |   \---datatable
+|   |   |       |       \---button-ext
+|   |   |       +---tagInput
+|   |   |       \---treeview
+|   |   +---modern_trade_sales
+|   |   +---other_issue
+|   |   +---other_issued
+|   |   +---other_issues
+|   |   +---po
+|   |   +---pos
+|   |   |   +---css
+|   |   |   +---fonts
+|   |   |   +---functions
+|   |   |   \---js
+|   |   +---price_setup
+|   |   +---product
+|   |   +---product_manage
+|   |   +---product_new
+|   |   +---quotation
+|   |   |   +---mrsp
+|   |   |   |   \---TCPDF
+|   |   |   |       +---config
+|   |   |   |       +---examples
+|   |   |   |       |   +---barcodes
+|   |   |   |       |   +---config
+|   |   |   |       |   +---data
+|   |   |   |       |   |   \---cert
+|   |   |   |       |   +---images
+|   |   |   |       |   \---lang
+|   |   |   |       +---fonts
+|   |   |   |       |   +---ae_fonts_2.0
+|   |   |   |       |   +---dejavu-fonts-ttf-2.33
+|   |   |   |       |   +---dejavu-fonts-ttf-2.34
+|   |   |   |       |   +---freefont-20100919
+|   |   |   |       |   \---freefont-20120503
+|   |   |   |       +---include
+|   |   |   |       |   \---barcodes
+|   |   |   |       \---tools
+|   |   |   \---TCPDF
+|   |   |       +---config
+|   |   |       +---examples
+|   |   |       |   +---barcodes
+|   |   |       |   +---config
+|   |   |       |   +---data
+|   |   |       |   |   \---cert
+|   |   |       |   +---images
+|   |   |       |   \---lang
+|   |   |       +---fonts
+|   |   |       |   +---ae_fonts_2.0
+|   |   |       |   +---dejavu-fonts-ttf-2.33
+|   |   |       |   +---dejavu-fonts-ttf-2.34
+|   |   |       |   +---freefont-20100919
+|   |   |       |   \---freefont-20120503
+|   |   |       +---include
+|   |   |       |   \---barcodes
+|   |   |       \---tools
+|   |   +---raw_material_manage
+|   |   +---report
+|   |   +---report_backup
+|   |   +---salesReturn
+|   |   +---sales_report
+|   |   +---sales_return
+|   |   +---setup
+|   |   +---so_manage
+|   |   +---ss
+|   |   +---super_admin
+|   |   +---super_shop_sales
+|   |   +---target
+|   |   +---wh_transfer
+|   |   +---wo
+|   |   |   \---TCPDF
+|   |   |       +---config
+|   |   |       +---examples
+|   |   |       |   +---barcodes
+|   |   |       |   +---config
+|   |   |       |   +---data
+|   |   |       |   |   \---cert
+|   |   |       |   +---images
+|   |   |       |   \---lang
+|   |   |       +---fonts
+|   |   |       |   +---ae_fonts_2.0
+|   |   |       |   +---dejavu-fonts-ttf-2.33
+|   |   |       |   +---dejavu-fonts-ttf-2.34
+|   |   |       |   +---freefont-20100919
+|   |   |       |   \---freefont-20120503
+|   |   |       +---include
+|   |   |       |   \---barcodes
+|   |   |       \---tools
+|   |   +---workorder
+|   |   +---wo_bckp_19_02_22
+|   |   +---wo_golden
+|   |   +---wo_re
+|   |   \---wo_sen
+|   +---support
+|   \---template
++---sec_mobile_app
+|   +---assets
+|   |   +---highcharts_js
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       |       +---forms
+|   |       |       +---helpers
+|   |       |       +---mixins
+|   |       |       +---utilities
+|   |       |       \---vendor
+|   |       +---chart-js-3.3.1
+|   |       |   \---chunks
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       +---sparklines
+|   |       \---swiperjs-6.6.2
+|   +---config
+|   +---inc
+|   +---shop_pic
+|   |   \---uploads
+|   \---uploads
++---sec_mobile_app_old
+|   +---assets
+|   |   +---highcharts_js
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       |       +---forms
+|   |       |       +---helpers
+|   |       |       +---mixins
+|   |       |       +---utilities
+|   |       |       \---vendor
+|   |       +---chart-js-3.3.1
+|   |       |   \---chunks
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       +---sparklines
+|   |       \---swiperjs-6.6.2
+|   +---config
+|   +---inc
+|   \---uploads
++---sec_mod
+|   +---build
+|   |   +---config
+|   |   +---js
+|   |   +---npm
+|   |   \---scss
+|   |       +---mixins
+|   |       +---pages
+|   |       +---parts
+|   |       \---plugins
+|   +---config
+|   |   +---pdf_maker
+|   |   |   +---composer
+|   |   |   +---mpdf
+|   |   |   |   \---mpdf
+|   |   |   |       +---.github
+|   |   |   |       +---data
+|   |   |   |       |   +---collations
+|   |   |   |       |   +---font
+|   |   |   |       |   +---iccprofiles
+|   |   |   |       |   \---patterns
+|   |   |   |       +---src
+|   |   |   |       |   +---Barcode
+|   |   |   |       |   +---Color
+|   |   |   |       |   +---Config
+|   |   |   |       |   +---Conversion
+|   |   |   |       |   +---Css
+|   |   |   |       |   +---Exception
+|   |   |   |       |   +---File
+|   |   |   |       |   +---Fonts
+|   |   |   |       |   +---Gif
+|   |   |   |       |   +---Image
+|   |   |   |       |   +---Language
+|   |   |   |       |   +---Log
+|   |   |   |       |   +---Output
+|   |   |   |       |   +---Pdf
+|   |   |   |       |   |   \---Protection
+|   |   |   |       |   +---Shaper
+|   |   |   |       |   +---Tag
+|   |   |   |       |   +---Utils
+|   |   |   |       |   \---Writer
+|   |   |   |       +---tmp
+|   |   |   |       \---ttfonts
+|   |   |   +---myclabs
+|   |   |   |   \---deep-copy
+|   |   |   |       +---doc
+|   |   |   |       \---src
+|   |   |   |           \---DeepCopy
+|   |   |   |               +---Exception
+|   |   |   |               +---Filter
+|   |   |   |               |   \---Doctrine
+|   |   |   |               +---Matcher
+|   |   |   |               |   \---Doctrine
+|   |   |   |               +---Reflection
+|   |   |   |               +---TypeFilter
+|   |   |   |               |   +---Date
+|   |   |   |               |   \---Spl
+|   |   |   |               \---TypeMatcher
+|   |   |   +---paragonie
+|   |   |   |   \---random_compat
+|   |   |   |       +---dist
+|   |   |   |       +---lib
+|   |   |   |       \---other
+|   |   |   +---psr
+|   |   |   |   \---log
+|   |   |   |       \---Psr
+|   |   |   |           \---Log
+|   |   |   |               \---Test
+|   |   |   \---setasign
+|   |   |       \---fpdi
+|   |   |           \---src
+|   |   |               +---PdfParser
+|   |   |               |   +---CrossReference
+|   |   |               |   +---Filter
+|   |   |               |   \---Type
+|   |   |               +---PdfReader
+|   |   |               |   \---DataStructure
+|   |   |               +---Tcpdf
+|   |   |               \---Tfpdf
+|   |   \---smtp
+|   |       +---language
+|   |       \---smtp
+|   +---dist
+|   |   +---css
+|   |   |   \---alt
+|   |   +---img
+|   |   |   \---credit
+|   |   \---js
+|   |       \---pages
+|   +---image
+|   +---inc
+|   +---pages
+|   |   \---main
+|   \---plugins
+|       +---bootstrap
+|       |   \---js
+|       +---bootstrap-colorpicker
+|       |   +---css
+|       |   \---js
+|       +---bootstrap-slider
+|       |   \---css
+|       +---bootstrap-switch
+|       |   +---css
+|       |   |   +---bootstrap2
+|       |   |   \---bootstrap3
+|       |   \---js
+|       +---bootstrap4-duallistbox
+|       +---bs-custom-file-input
+|       +---bs-stepper
+|       |   +---css
+|       |   \---js
+|       +---chart.js
+|       +---codemirror
+|       |   +---addon
+|       |   |   +---comment
+|       |   |   +---dialog
+|       |   |   +---display
+|       |   |   +---edit
+|       |   |   +---fold
+|       |   |   +---hint
+|       |   |   +---lint
+|       |   |   +---merge
+|       |   |   +---mode
+|       |   |   +---runmode
+|       |   |   +---scroll
+|       |   |   +---search
+|       |   |   +---selection
+|       |   |   +---tern
+|       |   |   \---wrap
+|       |   +---keymap
+|       |   +---mode
+|       |   |   +---apl
+|       |   |   +---asciiarmor
+|       |   |   +---asn.1
+|       |   |   +---asterisk
+|       |   |   +---brainfuck
+|       |   |   +---clike
+|       |   |   +---clojure
+|       |   |   +---cmake
+|       |   |   +---cobol
+|       |   |   +---coffeescript
+|       |   |   +---commonlisp
+|       |   |   +---crystal
+|       |   |   +---css
+|       |   |   +---cypher
+|       |   |   +---d
+|       |   |   +---dart
+|       |   |   +---diff
+|       |   |   +---django
+|       |   |   +---dockerfile
+|       |   |   +---dtd
+|       |   |   +---dylan
+|       |   |   +---ebnf
+|       |   |   +---ecl
+|       |   |   +---eiffel
+|       |   |   +---elm
+|       |   |   +---erlang
+|       |   |   +---factor
+|       |   |   +---fcl
+|       |   |   +---forth
+|       |   |   +---fortran
+|       |   |   +---gas
+|       |   |   +---gfm
+|       |   |   +---gherkin
+|       |   |   +---go
+|       |   |   +---groovy
+|       |   |   +---haml
+|       |   |   +---handlebars
+|       |   |   +---haskell
+|       |   |   +---haskell-literate
+|       |   |   +---haxe
+|       |   |   +---htmlembedded
+|       |   |   +---htmlmixed
+|       |   |   +---http
+|       |   |   +---idl
+|       |   |   +---javascript
+|       |   |   +---jinja2
+|       |   |   +---jsx
+|       |   |   +---julia
+|       |   |   +---livescript
+|       |   |   +---lua
+|       |   |   +---markdown
+|       |   |   +---mathematica
+|       |   |   +---mbox
+|       |   |   +---mirc
+|       |   |   +---mllike
+|       |   |   +---modelica
+|       |   |   +---mscgen
+|       |   |   +---mumps
+|       |   |   +---nginx
+|       |   |   +---nsis
+|       |   |   +---ntriples
+|       |   |   +---octave
+|       |   |   +---oz
+|       |   |   +---pascal
+|       |   |   +---pegjs
+|       |   |   +---perl
+|       |   |   +---php
+|       |   |   +---pig
+|       |   |   +---powershell
+|       |   |   +---properties
+|       |   |   +---protobuf
+|       |   |   +---pug
+|       |   |   +---puppet
+|       |   |   +---python
+|       |   |   +---q
+|       |   |   +---r
+|       |   |   +---rpm
+|       |   |   +---rst
+|       |   |   +---ruby
+|       |   |   +---rust
+|       |   |   +---sas
+|       |   |   +---sass
+|       |   |   +---scheme
+|       |   |   +---shell
+|       |   |   +---sieve
+|       |   |   +---slim
+|       |   |   +---smalltalk
+|       |   |   +---smarty
+|       |   |   +---solr
+|       |   |   +---soy
+|       |   |   +---sparql
+|       |   |   +---spreadsheet
+|       |   |   +---sql
+|       |   |   +---stex
+|       |   |   +---stylus
+|       |   |   +---swift
+|       |   |   +---tcl
+|       |   |   +---textile
+|       |   |   +---tiddlywiki
+|       |   |   +---tiki
+|       |   |   +---toml
+|       |   |   +---tornado
+|       |   |   +---troff
+|       |   |   +---ttcn
+|       |   |   +---ttcn-cfg
+|       |   |   +---turtle
+|       |   |   +---twig
+|       |   |   +---vb
+|       |   |   +---vbscript
+|       |   |   +---velocity
+|       |   |   +---verilog
+|       |   |   +---vhdl
+|       |   |   +---vue
+|       |   |   +---wast
+|       |   |   +---webidl
+|       |   |   +---xml
+|       |   |   +---xquery
+|       |   |   +---yacas
+|       |   |   +---yaml
+|       |   |   +---yaml-frontmatter
+|       |   |   \---z80
+|       |   \---theme
+|       +---datatables
+|       +---datatables-autofill
+|       |   +---css
+|       |   \---js
+|       +---datatables-bs4
+|       |   +---css
+|       |   \---js
+|       +---datatables-buttons
+|       |   +---css
+|       |   \---js
+|       +---datatables-colreorder
+|       |   +---css
+|       |   \---js
+|       +---datatables-fixedcolumns
+|       |   +---css
+|       |   \---js
+|       +---datatables-fixedheader
+|       |   +---css
+|       |   \---js
+|       +---datatables-keytable
+|       |   +---css
+|       |   \---js
+|       +---datatables-responsive
+|       |   +---css
+|       |   \---js
+|       +---datatables-rowgroup
+|       |   +---css
+|       |   \---js
+|       +---datatables-rowreorder
+|       |   +---css
+|       |   \---js
+|       +---datatables-scroller
+|       |   +---css
+|       |   \---js
+|       +---datatables-searchbuilder
+|       |   +---css
+|       |   \---js
+|       +---datatables-searchpanes
+|       |   +---css
+|       |   \---js
+|       +---datatables-select
+|       |   +---css
+|       |   \---js
+|       +---daterangepicker
+|       +---dropzone
+|       |   \---min
+|       +---ekko-lightbox
+|       +---fastclick
+|       +---filterizr
+|       +---flag-icon-css
+|       |   +---css
+|       |   \---flags
+|       |       +---1x1
+|       |       \---4x3
+|       +---flot
+|       |   \---plugins
+|       +---fontawesome-free
+|       |   +---css
+|       |   \---webfonts
+|       +---fullcalendar
+|       |   \---locales
+|       +---icheck-bootstrap
+|       +---inputmask
+|       +---ion-rangeslider
+|       |   +---css
+|       |   \---js
+|       +---jquery
+|       +---jquery-knob
+|       +---jquery-mapael
+|       |   \---maps
+|       +---jquery-mousewheel
+|       +---jquery-ui
+|       |   \---images
+|       +---jquery-validation
+|       |   \---localization
+|       +---jqvmap
+|       |   \---maps
+|       |       \---continents
+|       +---jsgrid
+|       |   +---demos
+|       |   \---i18n
+|       +---jszip
+|       +---moment
+|       |   \---locale
+|       +---overlayScrollbars
+|       |   +---css
+|       |   \---js
+|       +---pace-progress
+|       |   \---themes
+|       |       +---black
+|       |       +---blue
+|       |       +---green
+|       |       +---orange
+|       |       +---pink
+|       |       +---purple
+|       |       +---red
+|       |       +---silver
+|       |       +---white
+|       |       \---yellow
+|       +---pdfmake
+|       +---popper
+|       |   +---esm
+|       |   \---umd
+|       +---raphael
+|       +---select2
+|       |   +---css
+|       |   \---js
+|       |       \---i18n
+|       +---select2-bootstrap4-theme
+|       +---sparklines
+|       +---summernote
+|       |   +---font
+|       |   +---lang
+|       |   \---plugin
+|       |       +---databasic
+|       |       +---hello
+|       |       \---specialchars
+|       +---sweetalert2
+|       +---sweetalert2-theme-bootstrap-4
+|       +---tempusdominus-bootstrap-4
+|       |   +---css
+|       |   \---js
+|       +---toastr
+|       \---uplot
++---sec_mod_old
+|   +---pages
+|   |   \---main
+|   +---pic
+|   |   +---nid
+|   |   +---passport
+|   |   +---staff
+|   |   \---tin
+|   +---support
+|   \---template
++---task_mod
+|   +---common
+|   +---pages
+|   |   +---assign_contact_person
+|   |   +---assign_lead_person
+|   |   +---campaign_management
+|   |   +---communication
+|   |   +---dealer
+|   |   +---employee_list
+|   |   +---home
+|   |   +---include
+|   |   |   \---Style
+|   |   +---info_maker
+|   |   +---lead
+|   |   |   \---imgs
+|   |   |       \---company_logo
+|   |   +---lead_management
+|   |   +---main
+|   |   +---org
+|   |   |   \---imgs
+|   |   |       \---company_logo
+|   |   +---report
+|   |   +---roll
+|   |   +---service
+|   |   +---setup
+|   |   +---task_management
+|   |   |   \---imgs
+|   |   |       \---task_attachment
+|   |   \---task_report
+|   \---template
++---task_mod_old
+|   +---pages
+|   |   +---admin
+|   |   +---delivery
+|   |   +---main
+|   |   +---mr
+|   |   +---po
+|   |   +---po_backup
+|   |   +---po_foreign
+|   |   +---po_old
+|   |   +---report
+|   |   +---return
+|   |   +---return22
+|   |   +---rma_report
+|   |   +---setup
+|   |   |   \---summer
+|   |   |       +---font
+|   |   |       +---lang
+|   |   |       \---plugin
+|   |   |           +---databasic
+|   |   |           +---hello
+|   |   |           \---specialchars
+|   |   +---task
+|   |   +---task_report
+|   |   +---vendor_report
+|   |   \---workorder
+|   +---support
+|   \---template
++---tmp
+|   \---sessions
++---transport_mod
+|   +---common
+|   +---files
+|   |   +---expense
+|   |   +---fuel
+|   |   +---signature
+|   |   +---user
+|   |   +---vehicle_log
+|   |   \---vendor
+|   +---pages
+|   |   +---bill
+|   |   +---main
+|   |   |   +---assets
+|   |   |   |   +---css
+|   |   |   |   |   +---apps
+|   |   |   |   |   +---authentication
+|   |   |   |   |   +---components
+|   |   |   |   |   |   +---cards
+|   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   \---timeline
+|   |   |   |   |   +---dashboard
+|   |   |   |   |   +---elements
+|   |   |   |   |   +---forms
+|   |   |   |   |   +---pages
+|   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   +---faq
+|   |   |   |   |   |   \---privacy
+|   |   |   |   |   +---tables
+|   |   |   |   |   +---users
+|   |   |   |   |   \---widgets
+|   |   |   |   +---img
+|   |   |   |   \---js
+|   |   |   |       +---apps
+|   |   |   |       +---authentication
+|   |   |   |       +---components
+|   |   |   |       |   +---notification
+|   |   |   |       |   \---session-timeout
+|   |   |   |       +---dashboard
+|   |   |   |       +---elements
+|   |   |   |       +---forms
+|   |   |   |       |   \---bootstrap_validation
+|   |   |   |       +---ie11fix
+|   |   |   |       +---pages
+|   |   |   |       |   +---coming-soon
+|   |   |   |       |   \---faq
+|   |   |   |       +---users
+|   |   |   |       \---widgets
+|   |   |   +---bootstrap
+|   |   |   |   +---css
+|   |   |   |   \---js
+|   |   |   \---plugins
+|   |   |       +---animate
+|   |   |       +---apex
+|   |   |       +---autocomplete
+|   |   |       +---bootstrap-maxlength
+|   |   |       +---bootstrap-range-Slider
+|   |   |       +---bootstrap-select
+|   |   |       +---bootstrap-touchspin
+|   |   |       +---counter
+|   |   |       +---drag-and-drop
+|   |   |       |   \---dragula
+|   |   |       +---dropify
+|   |   |       |   \---fonts
+|   |   |       +---editors
+|   |   |       |   +---markdown
+|   |   |       |   \---quill
+|   |   |       +---file-upload
+|   |   |       +---flatpickr
+|   |   |       +---font-icons
+|   |   |       |   \---fontawesome
+|   |   |       |       +---css
+|   |   |       |       \---webfonts
+|   |   |       +---fullcalendar
+|   |   |       +---highlight
+|   |   |       |   \---styles
+|   |   |       +---input-mask
+|   |   |       +---jquery-step
+|   |   |       +---jquery-ui
+|   |   |       |   \---images
+|   |   |       +---jvector
+|   |   |       |   +---africa
+|   |   |       |   +---asia
+|   |   |       |   +---continents
+|   |   |       |   +---europe
+|   |   |       |   +---north_america
+|   |   |       |   +---oceania
+|   |   |       |   +---south-america
+|   |   |       |   \---worldmap_script
+|   |   |       +---lightbox
+|   |   |       |   \---default-skin
+|   |   |       +---loaders
+|   |   |       +---notification
+|   |   |       |   \---snackbar
+|   |   |       +---noUiSlider
+|   |   |       +---perfect-scrollbar
+|   |   |       +---pricing-table
+|   |   |       |   \---css
+|   |   |       +---select2
+|   |   |       +---table
+|   |   |       |   \---datatable
+|   |   |       |       \---button-ext
+|   |   |       +---tagInput
+|   |   |       \---treeview
+|   |   \---setup
+|   +---support
+|   \---template
++---UserApps
+|   +---assets
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       |       +---forms
+|   |       |       +---helpers
+|   |       |       +---mixins
+|   |       |       +---utilities
+|   |       |       \---vendor
+|   |       +---chart-js-3.3.1
+|   |       |   \---chunks
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       +---sparklines
+|   |       \---swiperjs-6.6.2
+|   +---config
+|   +---files
+|   |   \---att
+|   +---getdata
+|   \---inc
++---user_mod
+|   +---common
+|   +---css
+|   +---pages
+|   |   +---attendence
+|   |   +---att_1111
+|   |   +---basic
+|   |   +---bill
+|   |   +---communication
+|   |   +---daily_task
+|   |   +---home
+|   |   +---inventory
+|   |   +---kpi
+|   |   +---leave
+|   |   +---main
+|   |   +---od
+|   |   |   +---sweetalert
+|   |   |   \---sweetalerts
+|   |   +---od_report
+|   |   +---pa
+|   |   +---payroll
+|   |   +---profile
+|   |   +---report
+|   |   +---setup
+|   |   +---Task_list
+|   |   |   \---summer
+|   |   |       +---font
+|   |   |       +---lang
+|   |   |       \---plugin
+|   |   |           +---databasic
+|   |   |           +---hello
+|   |   |           \---specialchars
+|   |   +---Task_list_09-05-23
+|   |   |   \---summer
+|   |   |       +---font
+|   |   |       +---lang
+|   |   |       \---plugin
+|   |   |           +---databasic
+|   |   |           +---hello
+|   |   |           \---specialchars
+|   |   +---Task_list_old_20230506
+|   |   |   \---summer
+|   |   |       +---font
+|   |   |       +---lang
+|   |   |       \---plugin
+|   |   |           +---databasic
+|   |   |           +---hello
+|   |   |           \---specialchars
+|   |   +---transportation
+|   |   \---user
+|   \---template
++---user_mod_20230506
+|   +---common
+|   +---css
+|   +---pages
+|   |   +---attendence
+|   |   +---att_1111
+|   |   +---basic
+|   |   +---daily_task
+|   |   +---home
+|   |   +---inventory
+|   |   +---kpi
+|   |   +---leave
+|   |   +---main
+|   |   +---od
+|   |   |   +---sweetalert
+|   |   |   \---sweetalerts
+|   |   +---od_report
+|   |   +---pa
+|   |   +---payroll
+|   |   +---profile
+|   |   +---report
+|   |   +---setup
+|   |   +---tada
+|   |   +---Task_list
+|   |   |   \---summer
+|   |   |       +---font
+|   |   |       +---lang
+|   |   |       \---plugin
+|   |   |           +---databasic
+|   |   |           +---hello
+|   |   |           \---specialchars
+|   |   \---user
+|   \---template
++---user_pic
++---vehicle_mobile
+|   +---assets
+|   |   +---img
+|   |   +---js
+|   |   +---scss
+|   |   \---vendor
+|   |       +---bootstrap-5
+|   |       |   +---js
+|   |       |   \---scss
+|   |       |       +---forms
+|   |       |       +---helpers
+|   |       |       +---mixins
+|   |       |       +---utilities
+|   |       |       \---vendor
+|   |       +---chart-js-3.3.1
+|   |       |   \---chunks
+|   |       +---daterangepicker
+|   |       +---nouislider
+|   |       +---progressbar-js
+|   |       +---sparklines
+|   |       \---swiperjs-6.6.2
+|   +---config
+|   +---files
+|   |   +---att
+|   |   +---fuel
+|   |   +---maintenance
+|   |   \---office_ex
+|   \---inc
++---vehicle_mod
+|   +---common
+|   +---files
+|   |   +---expense
+|   |   +---fuel
+|   |   +---signature
+|   |   +---user
+|   |   +---vehicle_log
+|   |   \---vendor
+|   +---pages
+|   |   +---admin
+|   |   +---agent
+|   |   +---attendance
+|   |   +---buyer
+|   |   +---cdo
+|   |   +---chalan_vat
+|   |   +---challan_list
+|   |   +---collec_report
+|   |   +---collec_report2
+|   |   +---damage_report
+|   |   +---ddo
+|   |   +---dealer
+|   |   +---DirectSalese
+|   |   +---do
+|   |   +---double_jv
+|   |   +---edit_wo
+|   |   +---factory
+|   |   +---files
+|   |   +---fr
+|   |   +---fuel_expense
+|   |   +---gift_offer
+|   |   +---ido
+|   |   +---ims
+|   |   +---main
+|   |   |   +---assets
+|   |   |   |   +---css
+|   |   |   |   |   +---apps
+|   |   |   |   |   +---authentication
+|   |   |   |   |   +---components
+|   |   |   |   |   |   +---cards
+|   |   |   |   |   |   +---tabs-accordian
+|   |   |   |   |   |   \---timeline
+|   |   |   |   |   +---dashboard
+|   |   |   |   |   +---elements
+|   |   |   |   |   +---forms
+|   |   |   |   |   +---pages
+|   |   |   |   |   |   +---coming-soon
+|   |   |   |   |   |   +---faq
+|   |   |   |   |   |   \---privacy
+|   |   |   |   |   +---tables
+|   |   |   |   |   +---users
+|   |   |   |   |   \---widgets
+|   |   |   |   +---img
+|   |   |   |   \---js
+|   |   |   |       +---apps
+|   |   |   |       +---authentication
+|   |   |   |       +---components
+|   |   |   |       |   +---notification
+|   |   |   |       |   \---session-timeout
+|   |   |   |       +---dashboard
+|   |   |   |       +---elements
+|   |   |   |       +---forms
+|   |   |   |       |   \---bootstrap_validation
+|   |   |   |       +---ie11fix
+|   |   |   |       +---pages
+|   |   |   |       |   +---coming-soon
+|   |   |   |       |   \---faq
+|   |   |   |       +---users
+|   |   |   |       \---widgets
+|   |   |   +---bootstrap
+|   |   |   |   +---css
+|   |   |   |   \---js
+|   |   |   \---plugins
+|   |   |       +---animate
+|   |   |       +---apex
+|   |   |       +---autocomplete
+|   |   |       +---bootstrap-maxlength
+|   |   |       +---bootstrap-range-Slider
+|   |   |       +---bootstrap-select
+|   |   |       +---bootstrap-touchspin
+|   |   |       +---counter
+|   |   |       +---drag-and-drop
+|   |   |       |   \---dragula
+|   |   |       +---dropify
+|   |   |       |   \---fonts
+|   |   |       +---editors
+|   |   |       |   +---markdown
+|   |   |       |   \---quill
+|   |   |       +---file-upload
+|   |   |       +---flatpickr
+|   |   |       +---font-icons
+|   |   |       |   \---fontawesome
+|   |   |       |       +---css
+|   |   |       |       \---webfonts
+|   |   |       +---fullcalendar
+|   |   |       +---highlight
+|   |   |       |   \---styles
+|   |   |       +---input-mask
+|   |   |       +---jquery-step
+|   |   |       +---jquery-ui
+|   |   |       |   \---images
+|   |   |       +---jvector
+|   |   |       |   +---africa
+|   |   |       |   +---asia
+|   |   |       |   +---continents
+|   |   |       |   +---europe
+|   |   |       |   +---north_america
+|   |   |       |   +---oceania
+|   |   |       |   +---south-america
+|   |   |       |   \---worldmap_script
+|   |   |       +---lightbox
+|   |   |       |   \---default-skin
+|   |   |       +---loaders
+|   |   |       +---notification
+|   |   |       |   \---snackbar
+|   |   |       +---noUiSlider
+|   |   |       +---perfect-scrollbar
+|   |   |       +---pricing-table
+|   |   |       |   \---css
+|   |   |       +---select2
+|   |   |       +---table
+|   |   |       |   \---datatable
+|   |   |       |       \---button-ext
+|   |   |       +---tagInput
+|   |   |       \---treeview
+|   |   +---maturity
+|   |   +---other_expense
+|   |   +---pass
+|   |   +---po
+|   |   +---pos
+|   |   |   +---css
+|   |   |   +---fonts
+|   |   |   +---functions
+|   |   |   \---js
+|   |   +---price_setup
+|   |   +---product
+|   |   +---product_manage
+|   |   +---raw_material_manage
+|   |   +---report
+|   |   +---salesReturn
+|   |   +---setup
+|   |   +---so_verify
+|   |   +---tools
+|   |   +---vehicle_req
+|   |   \---workorder
+|   +---support
+|   \---template
++---vendor_mod
+|   +---pages
+|   |   +---main
+|   |   +---po
+|   |   +---quotation
+|   |   +---req_list
+|   |   +---vendor
+|   |   \---vendor_statement
+|   +---pic
+|   |   +---nid
+|   |   +---passport
+|   |   +---staff
+|   |   \---tin
+|   +---support
+|   +---template
+|   \---vendor_statement
+\---warehouse_mod
+    +---pages
+    |   +---admin
+    |   +---blend_sheet
+    |   +---blend_sheet_old
+    |   |   \---blend_sheet
+    |   +---buyer
+    |   +---cash_purchase_golden
+    |   +---cash_sales_golden
+    |   |   \---pr
+    |   +---cfr
+    |   |   +---production_issue
+    |   |   \---production_receive
+    |   +---chalan_report
+    |   +---challan_list
+    |   +---challan_list_golden
+    |   +---change_password
+    |   +---damage_report
+    |   |   \---do
+    |   +---dealer
+    |   +---dealer_old-06Aug24
+    |   +---depot_transfer
+    |   +---direct_purchase
+    |   +---direct_purchase_nal
+    |   +---direct_sales
+    |   +---direct_sales_old
+    |   +---do
+    |   |   +---bootstrap
+    |   |   \---invoice
+    |   |       \---bootstrap
+    |   +---do_purchase
+    |   +---do_transfer
+    |   +---edit_wo
+    |   +---factory
+    |   +---fr
+    |   +---fr_old
+    |   +---gb_production
+    |   +---ido
+    |   +---inventory_journal
+    |   +---item_info
+    |   +---local_purchase
+    |   |   \---mr
+    |   +---main
+    |   |   +---assets
+    |   |   |   +---css
+    |   |   |   |   +---apps
+    |   |   |   |   +---authentication
+    |   |   |   |   +---components
+    |   |   |   |   |   +---cards
+    |   |   |   |   |   +---tabs-accordian
+    |   |   |   |   |   \---timeline
+    |   |   |   |   +---dashboard
+    |   |   |   |   +---elements
+    |   |   |   |   +---forms
+    |   |   |   |   +---pages
+    |   |   |   |   |   +---coming-soon
+    |   |   |   |   |   +---error
+    |   |   |   |   |   +---faq
+    |   |   |   |   |   \---privacy
+    |   |   |   |   +---tables
+    |   |   |   |   +---users
+    |   |   |   |   \---widgets
+    |   |   |   +---img
+    |   |   |   \---js
+    |   |   |       +---apps
+    |   |   |       +---authentication
+    |   |   |       +---clipboard
+    |   |   |       +---components
+    |   |   |       |   +---notification
+    |   |   |       |   \---session-timeout
+    |   |   |       +---dashboard
+    |   |   |       +---elements
+    |   |   |       +---forms
+    |   |   |       |   \---bootstrap_validation
+    |   |   |       +---ie11fix
+    |   |   |       +---libs
+    |   |   |       +---pages
+    |   |   |       |   +---coming-soon
+    |   |   |       |   \---faq
+    |   |   |       +---users
+    |   |   |       \---widgets
+    |   |   \---bootstrap
+    |   |       +---css
+    |   |       \---js
+    |   +---mr
+    |   +---mr3
+    |   +---mr_old
+    |   +---mr_requi
+    |   |   +---production_issue
+    |   |   \---production_receive
+    |   +---ob
+    |   +---odo
+    |   +---Official
+    |   |   +---Aamra
+    |   |   |   \---Proposal
+    |   |   \---Case Study
+    |   +---other_issue
+    |   +---other_issue2
+    |   +---other_receive
+    |   +---other_receive_black_tea
+    |   +---other_receive_golden
+    |   +---other_sales
+    |   |   \---pr
+    |   +---pos
+    |   |   +---css
+    |   |   +---fonts
+    |   |   +---functions
+    |   |   \---js
+    |   +---po_receiving
+    |   |   \---chm
+    |   +---po_receiving_golden
+    |   |   \---chm
+    |   +---po_return
+    |   +---po_wo
+    |   |   \---chosen
+    |   +---pr
+    |   |   \---chm
+    |   +---price_setup
+    |   +---production
+    |   +---production_dailyrice
+    |   +---production_golden
+    |   +---production_issue
+    |   +---production_issue_old
+    |   +---production_receive
+    |   +---production_return
+    |   +---product_manage
+    |   +---pr_black_tea
+    |   |   \---chm
+    |   +---pr_black_tea_new
+    |   |   \---chm
+    |   +---pr_packing_mat
+    |   |   \---chm
+    |   +---purchase_return
+    |   +---purchase_returned
+    |   +---purchase_returns
+    |   +---qc_inspection
+    |   +---raw_material_manage
+    |   +---raw_tea
+    |   +---recipe
+    |   +---report
+    |   +---reprocessing
+    |   +---reprocessings
+    |   +---reprocessing_070123
+    |   +---reprocessing_8112021
+    |   +---reprocessing_tor
+    |   +---salesReturn
+    |   +---sales_return
+    |   +---sales_return_invoice
+    |   +---SCS
+    |   +---setup
+    |   +---stationery_consumption
+    |   +---tea
+    |   +---template
+    |   +---vendor
+    |   +---wh_transfer
+    |   +---wo
+    |   +---workorder
+    |   +---wo_dailyrice
+    |   +---wo_golden
+    |   \---ws
+    +---support
+    \---template
